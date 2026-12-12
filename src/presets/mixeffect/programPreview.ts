@@ -1,5 +1,7 @@
 import type { CompanionPresetGroup, CompanionButtonStyleProps } from '@companion-module/base'
 import type { SourceInfo } from '../../options/sources.js'
+import { SourcesToChoices } from '../../options/util.js'
+import { presetMixEffectInput } from '../variableInput.js'
 import type { PresetsBuilderContext } from '../context.js'
 import type { AtemSchema } from '../../schema.js'
 
@@ -15,6 +17,9 @@ export function createProgramPreviewPresets(
 		name: `MixEffect Program/Preview`,
 		definitions: groups,
 	})
+
+	const meInput = presetMixEffectInput(context.model)
+	const sourceInput = { type: 'dropdown', label: 'Input', choices: SourcesToChoices(meSources) } as const
 
 	context.definitions[`preview_me`] = {
 		name: `Preview button for X`,
@@ -56,12 +61,14 @@ export function createProgramPreviewPresets(
 			{
 				variableType: 'simple',
 				variableName: 'me',
-				startupValue: 0,
+				startupValue: 1,
+				input: meInput,
 			},
 			{
 				variableType: 'simple',
 				variableName: 'input',
-				startupValue: 0,
+				startupValue: meSources[0]?.id ?? 0,
+				input: sourceInput,
 			},
 		],
 	}
@@ -105,12 +112,14 @@ export function createProgramPreviewPresets(
 			{
 				variableType: 'simple',
 				variableName: 'me',
-				startupValue: 0,
+				startupValue: 1,
+				input: meInput,
 			},
 			{
 				variableType: 'simple',
 				variableName: 'input',
-				startupValue: 0,
+				startupValue: meSources[0]?.id ?? 0,
+				input: sourceInput,
 			},
 		],
 	}
@@ -165,12 +174,14 @@ export function createProgramPreviewPresets(
 			{
 				variableType: 'simple',
 				variableName: 'me',
-				startupValue: 0,
+				startupValue: 1,
+				input: meInput,
 			},
 			{
 				variableType: 'simple',
 				variableName: 'input',
-				startupValue: 0,
+				startupValue: meSources[0]?.id ?? 0,
+				input: sourceInput,
 			},
 		],
 	}
