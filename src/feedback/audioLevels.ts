@@ -13,12 +13,16 @@ import type { StateWrapper } from '../state.js'
 export type AtemAudioLevelFeedbacks = {
 	['fairlightAudioMasterLevel']: {
 		type: 'value'
+		/** The level in dB, or null when it isn't known */
+		result: number | null
 		options: {
 			meter: JsonValue
 		}
 	}
 	['fairlightAudioInputLevel']: {
 		type: 'value'
+		/** The level in dB, or null when it isn't known */
+		result: number | null
 		options: {
 			input: number
 			source: string
