@@ -1,5 +1,7 @@
 import type { CompanionPresetGroup, CompanionButtonStyleProps } from '@companion-module/base'
 import { GetSourcesListForType } from '../options/sources.js'
+import { AtemAuxPicker, AtemAuxSourcePicker } from '../options/aux-outputs.js'
+import { toPresetVariableInput } from './variableInput.js'
 import type { AtemState } from 'atem-connection'
 import type { PresetsBuilderContext } from './context.js'
 import type { AtemSchema } from '../schema.js'
@@ -57,12 +59,14 @@ export function createAuxOutputPresets(
 			{
 				variableType: 'simple',
 				variableName: 'input',
-				startupValue: 0,
+				startupValue: 1,
+				input: toPresetVariableInput(AtemAuxSourcePicker(context.model, state)),
 			},
 			{
 				variableType: 'simple',
 				variableName: 'output',
-				startupValue: 0,
+				startupValue: 1,
+				input: toPresetVariableInput(AtemAuxPicker(context.model)),
 			},
 		],
 	}

@@ -2,6 +2,8 @@ import type { CompanionPresetGroup, CompanionButtonStyleProps } from '@companion
 import type { PresetsBuilderContext } from './context.js'
 import type { AtemSchema } from '../schema.js'
 import { iterateTimes } from '../util.js'
+import { AtemRatePicker } from '../options/common.js'
+import { presetMixEffectInput, toPresetVariableInput } from './variableInput.js'
 
 export function createFadeToBlackPresets(
 	context: PresetsBuilderContext,
@@ -14,6 +16,8 @@ export function createFadeToBlackPresets(
 		name: `Fade to Black`,
 		definitions: groups,
 	})
+
+	const meInput = presetMixEffectInput(context.model)
 
 	groups.push({
 		id: 'ftb_auto',
@@ -105,7 +109,8 @@ export function createFadeToBlackPresets(
 			{
 				variableType: 'simple',
 				variableName: 'me',
-				startupValue: 0,
+				startupValue: 1,
+				input: meInput,
 			},
 		],
 	}
@@ -150,12 +155,14 @@ export function createFadeToBlackPresets(
 			{
 				variableType: 'simple',
 				variableName: 'me',
-				startupValue: 0,
+				startupValue: 1,
+				input: meInput,
 			},
 			{
 				variableType: 'simple',
 				variableName: 'rate',
-				startupValue: 0,
+				startupValue: 25,
+				input: toPresetVariableInput(AtemRatePicker('Rate')),
 			},
 		],
 	}
