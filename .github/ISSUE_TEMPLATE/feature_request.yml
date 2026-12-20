@@ -1,8 +1,8 @@
 name: Feature Request
 description: Request a new feature within this module
-title: '[Feature]: '
 labels:
   - enhancement
+type: Enhancement
 body:
   - type: checkboxes
     attributes:
@@ -23,10 +23,10 @@ body:
       label: Describe the feature
       description: A clear and concise description of what the feature does. Mocked up screenshots (no matter how rough) are always helpful in understanding.
     validations:
-      required: false
+      required: true
   - type: textarea
     attributes:
-      label: Usecases
-      description: Add a couple of usecases for why this should be implemented and when/why to use it.
+      label: Use cases
+      description: Add a couple of use cases for why this should be implemented and when/why to use it.
     validations:
       required: false
