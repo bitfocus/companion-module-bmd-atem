@@ -26,7 +26,7 @@ export const ModelSpecConstellationIP4MEPlus: ModelSpec = {
 	MVs: 4,
 	multiviewerFullGrid: true,
 	multiviewerOverlay: true,
-	DVEs: 1,
+	DVEs: 4,
 	SSrc: 2,
 	superSourceBoxBorder: true,
 	macros: 100,

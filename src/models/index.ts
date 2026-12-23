@@ -45,6 +45,7 @@ import type { FairlightAudioRouting } from 'atem-connection/dist/state/fairlight
 import { ModelSpecConstellation4K4MEPlus } from './constellation4K4MePlus.js'
 import { ModelSpecMiniExtremeISOG2 } from './miniextremeisog2.js'
 import { ModelSpecConstellationIP4MEPlus } from './constellationIp4MePlus.js'
+import { ModelSpecConstellationIP4ME } from './constellationIp4Me.js'
 
 export * from './types.js'
 
@@ -81,6 +82,7 @@ export const ALL_MODELS: ModelSpec[] = [
 	ModelSpecConstellation4K4ME,
 	ModelSpecConstellation4K4MEPlus,
 	ModelSpecTVS4K8,
+	ModelSpecConstellationIP4ME,
 	ModelSpecConstellationIP4MEPlus,
 ]
 
@@ -123,12 +125,21 @@ export function GetParsedModelSpec({
 		meAvailability: inp.meAvailability,
 		externalPorts: inp.externalPorts ?? undefined,
 	}))
+
+	const meCount = info.capabilities?.mixEffects ?? defaults.MEs
+	// Per-box SuperSource borders indicate the Constellation HD range or newer
+	const superSourceBoxBorder = video.superSources.some((ssrc) => ssrc?.boxes.some((box) => box?.border !== undefined))
+
+	let dveCount = info.capabilities?.DVEs ?? defaults.DVEs
+	// The Constellation range reports the DVE count per M/E, not the total
+	if (superSourceBoxBorder) dveCount *= meCount
+
 	return {
 		id: info.model,
 		label: info.productIdentifier ?? 'Blackmagic ATEM',
 		inputs: simpleInputs,
 		outputs: info.capabilities ? generateOutputs('Aux/Output', info.capabilities.auxilliaries) : defaults.outputs,
-		MEs: info.capabilities?.mixEffects ?? defaults.MEs,
+		MEs: meCount,
 		USKs: info.mixEffects[0]?.keyCount ?? defaults.USKs,
 		DSKs: info.capabilities?.downstreamKeyers ?? defaults.DSKs,
 		MVs: settings.multiViewers.length,
@@ -136,9 +147,9 @@ export function GetParsedModelSpec({
 		multiviewerOverlay:
 			settings.multiViewers?.[0]?.borderColor !== undefined ||
 			settings.multiViewers?.[0]?.windows?.[0]?.overlayProperties !== undefined,
-		DVEs: info.capabilities?.DVEs ?? defaults.DVEs,
+		DVEs: dveCount,
 		SSrc: info.capabilities?.superSources ?? defaults.SSrc,
-		superSourceBoxBorder: video.superSources.some((ssrc) => ssrc?.boxes.some((box) => box?.border !== undefined)),
+		superSourceBoxBorder,
 		macros: info.macroPool?.macroCount ?? defaults.macros,
 		displayClock: displayClock ? 1 : 0,
 		media: {

@@ -32,6 +32,10 @@ To add a new model to the list:
 
 ## Changes
 
+## v4.6.0
+
+- Support for Constellation IP models
+
 ## v4.5.0
 
 - Require Companion 5.0+
