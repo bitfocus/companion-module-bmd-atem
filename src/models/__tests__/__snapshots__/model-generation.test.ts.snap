@@ -111,7 +111,7 @@ exports[`Check 1 M/E Constellation 4K (28) 1`] = `
             1,
           ],
           "inputId": 1,
-          "sourceName": "Input 1 1/2",
+          "sourceName": "Input 1",
         },
         {
           "channelPairs": [
@@ -119,7 +119,7 @@ exports[`Check 1 M/E Constellation 4K (28) 1`] = `
             1,
           ],
           "inputId": 2,
-          "sourceName": "Input 2 1/2",
+          "sourceName": "Input 2",
         },
         {
           "channelPairs": [
@@ -127,7 +127,7 @@ exports[`Check 1 M/E Constellation 4K (28) 1`] = `
             1,
           ],
           "inputId": 3,
-          "sourceName": "Input 3 1/2",
+          "sourceName": "Input 3",
         },
         {
           "channelPairs": [
@@ -135,7 +135,7 @@ exports[`Check 1 M/E Constellation 4K (28) 1`] = `
             1,
           ],
           "inputId": 4,
-          "sourceName": "Input 4 1/2",
+          "sourceName": "Input 4",
         },
         {
           "channelPairs": [
@@ -143,7 +143,7 @@ exports[`Check 1 M/E Constellation 4K (28) 1`] = `
             1,
           ],
           "inputId": 5,
-          "sourceName": "Input 5 1/2",
+          "sourceName": "Input 5",
         },
         {
           "channelPairs": [
@@ -151,7 +151,7 @@ exports[`Check 1 M/E Constellation 4K (28) 1`] = `
             1,
           ],
           "inputId": 6,
-          "sourceName": "Input 6 1/2",
+          "sourceName": "Input 6",
         },
         {
           "channelPairs": [
@@ -159,7 +159,7 @@ exports[`Check 1 M/E Constellation 4K (28) 1`] = `
             1,
           ],
           "inputId": 7,
-          "sourceName": "Input 7 1/2",
+          "sourceName": "Input 7",
         },
         {
           "channelPairs": [
@@ -167,7 +167,7 @@ exports[`Check 1 M/E Constellation 4K (28) 1`] = `
             1,
           ],
           "inputId": 8,
-          "sourceName": "Input 8 1/2",
+          "sourceName": "Input 8",
         },
         {
           "channelPairs": [
@@ -175,7 +175,7 @@ exports[`Check 1 M/E Constellation 4K (28) 1`] = `
             1,
           ],
           "inputId": 9,
-          "sourceName": "Input 9 1/2",
+          "sourceName": "Input 9",
         },
         {
           "channelPairs": [
@@ -183,7 +183,7 @@ exports[`Check 1 M/E Constellation 4K (28) 1`] = `
             1,
           ],
           "inputId": 10,
-          "sourceName": "Input 10 1/2",
+          "sourceName": "Input 10",
         },
         {
           "channelPairs": [
@@ -694,7 +694,7 @@ exports[`Check 1 M/E Constellation HD (18) 1`] = `
             1,
           ],
           "inputId": 1,
-          "sourceName": "Input 1 1/2",
+          "sourceName": "Input 1",
         },
         {
           "channelPairs": [
@@ -702,7 +702,7 @@ exports[`Check 1 M/E Constellation HD (18) 1`] = `
             1,
           ],
           "inputId": 2,
-          "sourceName": "Input 2 1/2",
+          "sourceName": "Input 2",
         },
         {
           "channelPairs": [
@@ -710,7 +710,7 @@ exports[`Check 1 M/E Constellation HD (18) 1`] = `
             1,
           ],
           "inputId": 3,
-          "sourceName": "Input 3 1/2",
+          "sourceName": "Input 3",
         },
         {
           "channelPairs": [
@@ -718,7 +718,7 @@ exports[`Check 1 M/E Constellation HD (18) 1`] = `
             1,
           ],
           "inputId": 4,
-          "sourceName": "Input 4 1/2",
+          "sourceName": "Input 4",
         },
         {
           "channelPairs": [
@@ -726,7 +726,7 @@ exports[`Check 1 M/E Constellation HD (18) 1`] = `
             1,
           ],
           "inputId": 5,
-          "sourceName": "Input 5 1/2",
+          "sourceName": "Input 5",
         },
         {
           "channelPairs": [
@@ -734,7 +734,7 @@ exports[`Check 1 M/E Constellation HD (18) 1`] = `
             1,
           ],
           "inputId": 6,
-          "sourceName": "Input 6 1/2",
+          "sourceName": "Input 6",
         },
         {
           "channelPairs": [
@@ -742,7 +742,7 @@ exports[`Check 1 M/E Constellation HD (18) 1`] = `
             1,
           ],
           "inputId": 7,
-          "sourceName": "Input 7 1/2",
+          "sourceName": "Input 7",
         },
         {
           "channelPairs": [
@@ -750,7 +750,7 @@ exports[`Check 1 M/E Constellation HD (18) 1`] = `
             1,
           ],
           "inputId": 8,
-          "sourceName": "Input 8 1/2",
+          "sourceName": "Input 8",
         },
         {
           "channelPairs": [
@@ -758,7 +758,7 @@ exports[`Check 1 M/E Constellation HD (18) 1`] = `
             1,
           ],
           "inputId": 9,
-          "sourceName": "Input 9 1/2",
+          "sourceName": "Input 9",
         },
         {
           "channelPairs": [
@@ -766,7 +766,7 @@ exports[`Check 1 M/E Constellation HD (18) 1`] = `
             1,
           ],
           "inputId": 10,
-          "sourceName": "Input 10 1/2",
+          "sourceName": "Input 10",
         },
         {
           "channelPairs": [
@@ -1885,7 +1885,7 @@ exports[`Check 2 M/E Constellation 4K (29) 1`] = `
             1,
           ],
           "inputId": 1,
-          "sourceName": "Input 1 1/2",
+          "sourceName": "Input 1",
         },
         {
           "channelPairs": [
@@ -1893,7 +1893,7 @@ exports[`Check 2 M/E Constellation 4K (29) 1`] = `
             1,
           ],
           "inputId": 2,
-          "sourceName": "Input 2 1/2",
+          "sourceName": "Input 2",
         },
         {
           "channelPairs": [
@@ -1901,7 +1901,7 @@ exports[`Check 2 M/E Constellation 4K (29) 1`] = `
             1,
           ],
           "inputId": 3,
-          "sourceName": "Input 3 1/2",
+          "sourceName": "Input 3",
         },
         {
           "channelPairs": [
@@ -1909,7 +1909,7 @@ exports[`Check 2 M/E Constellation 4K (29) 1`] = `
             1,
           ],
           "inputId": 4,
-          "sourceName": "Input 4 1/2",
+          "sourceName": "Input 4",
         },
         {
           "channelPairs": [
@@ -1917,7 +1917,7 @@ exports[`Check 2 M/E Constellation 4K (29) 1`] = `
             1,
           ],
           "inputId": 5,
-          "sourceName": "Input 5 1/2",
+          "sourceName": "Input 5",
         },
         {
           "channelPairs": [
@@ -1925,7 +1925,7 @@ exports[`Check 2 M/E Constellation 4K (29) 1`] = `
             1,
           ],
           "inputId": 6,
-          "sourceName": "Input 6 1/2",
+          "sourceName": "Input 6",
         },
         {
           "channelPairs": [
@@ -1933,7 +1933,7 @@ exports[`Check 2 M/E Constellation 4K (29) 1`] = `
             1,
           ],
           "inputId": 7,
-          "sourceName": "Input 7 1/2",
+          "sourceName": "Input 7",
         },
         {
           "channelPairs": [
@@ -1941,7 +1941,7 @@ exports[`Check 2 M/E Constellation 4K (29) 1`] = `
             1,
           ],
           "inputId": 8,
-          "sourceName": "Input 8 1/2",
+          "sourceName": "Input 8",
         },
         {
           "channelPairs": [
@@ -1949,7 +1949,7 @@ exports[`Check 2 M/E Constellation 4K (29) 1`] = `
             1,
           ],
           "inputId": 9,
-          "sourceName": "Input 9 1/2",
+          "sourceName": "Input 9",
         },
         {
           "channelPairs": [
@@ -1957,7 +1957,7 @@ exports[`Check 2 M/E Constellation 4K (29) 1`] = `
             1,
           ],
           "inputId": 10,
-          "sourceName": "Input 10 1/2",
+          "sourceName": "Input 10",
         },
         {
           "channelPairs": [
@@ -1965,7 +1965,7 @@ exports[`Check 2 M/E Constellation 4K (29) 1`] = `
             1,
           ],
           "inputId": 11,
-          "sourceName": "Input 11 1/2",
+          "sourceName": "Input 11",
         },
         {
           "channelPairs": [
@@ -1973,7 +1973,7 @@ exports[`Check 2 M/E Constellation 4K (29) 1`] = `
             1,
           ],
           "inputId": 12,
-          "sourceName": "Input 12 1/2",
+          "sourceName": "Input 12",
         },
         {
           "channelPairs": [
@@ -1981,7 +1981,7 @@ exports[`Check 2 M/E Constellation 4K (29) 1`] = `
             1,
           ],
           "inputId": 13,
-          "sourceName": "Input 13 1/2",
+          "sourceName": "Input 13",
         },
         {
           "channelPairs": [
@@ -1989,7 +1989,7 @@ exports[`Check 2 M/E Constellation 4K (29) 1`] = `
             1,
           ],
           "inputId": 14,
-          "sourceName": "Input 14 1/2",
+          "sourceName": "Input 14",
         },
         {
           "channelPairs": [
@@ -1997,7 +1997,7 @@ exports[`Check 2 M/E Constellation 4K (29) 1`] = `
             1,
           ],
           "inputId": 15,
-          "sourceName": "Input 15 1/2",
+          "sourceName": "Input 15",
         },
         {
           "channelPairs": [
@@ -2005,7 +2005,7 @@ exports[`Check 2 M/E Constellation 4K (29) 1`] = `
             1,
           ],
           "inputId": 16,
-          "sourceName": "Input 16 1/2",
+          "sourceName": "Input 16",
         },
         {
           "channelPairs": [
@@ -2013,7 +2013,7 @@ exports[`Check 2 M/E Constellation 4K (29) 1`] = `
             1,
           ],
           "inputId": 17,
-          "sourceName": "Input 17 1/2",
+          "sourceName": "Input 17",
         },
         {
           "channelPairs": [
@@ -2021,7 +2021,7 @@ exports[`Check 2 M/E Constellation 4K (29) 1`] = `
             1,
           ],
           "inputId": 18,
-          "sourceName": "Input 18 1/2",
+          "sourceName": "Input 18",
         },
         {
           "channelPairs": [
@@ -2029,7 +2029,7 @@ exports[`Check 2 M/E Constellation 4K (29) 1`] = `
             1,
           ],
           "inputId": 19,
-          "sourceName": "Input 19 1/2",
+          "sourceName": "Input 19",
         },
         {
           "channelPairs": [
@@ -2037,7 +2037,7 @@ exports[`Check 2 M/E Constellation 4K (29) 1`] = `
             1,
           ],
           "inputId": 20,
-          "sourceName": "Input 20 1/2",
+          "sourceName": "Input 20",
         },
         {
           "channelPairs": [
@@ -2883,7 +2883,7 @@ exports[`Check 2 M/E Constellation HD (19) 1`] = `
             1,
           ],
           "inputId": 1,
-          "sourceName": "Input 1 1/2",
+          "sourceName": "Input 1",
         },
         {
           "channelPairs": [
@@ -2891,7 +2891,7 @@ exports[`Check 2 M/E Constellation HD (19) 1`] = `
             1,
           ],
           "inputId": 2,
-          "sourceName": "Input 2 1/2",
+          "sourceName": "Input 2",
         },
         {
           "channelPairs": [
@@ -2899,7 +2899,7 @@ exports[`Check 2 M/E Constellation HD (19) 1`] = `
             1,
           ],
           "inputId": 3,
-          "sourceName": "Input 3 1/2",
+          "sourceName": "Input 3",
         },
         {
           "channelPairs": [
@@ -2907,7 +2907,7 @@ exports[`Check 2 M/E Constellation HD (19) 1`] = `
             1,
           ],
           "inputId": 4,
-          "sourceName": "Input 4 1/2",
+          "sourceName": "Input 4",
         },
         {
           "channelPairs": [
@@ -2915,7 +2915,7 @@ exports[`Check 2 M/E Constellation HD (19) 1`] = `
             1,
           ],
           "inputId": 5,
-          "sourceName": "Input 5 1/2",
+          "sourceName": "Input 5",
         },
         {
           "channelPairs": [
@@ -2923,7 +2923,7 @@ exports[`Check 2 M/E Constellation HD (19) 1`] = `
             1,
           ],
           "inputId": 6,
-          "sourceName": "Input 6 1/2",
+          "sourceName": "Input 6",
         },
         {
           "channelPairs": [
@@ -2931,7 +2931,7 @@ exports[`Check 2 M/E Constellation HD (19) 1`] = `
             1,
           ],
           "inputId": 7,
-          "sourceName": "Input 7 1/2",
+          "sourceName": "Input 7",
         },
         {
           "channelPairs": [
@@ -2939,7 +2939,7 @@ exports[`Check 2 M/E Constellation HD (19) 1`] = `
             1,
           ],
           "inputId": 8,
-          "sourceName": "Input 8 1/2",
+          "sourceName": "Input 8",
         },
         {
           "channelPairs": [
@@ -2947,7 +2947,7 @@ exports[`Check 2 M/E Constellation HD (19) 1`] = `
             1,
           ],
           "inputId": 9,
-          "sourceName": "Input 9 1/2",
+          "sourceName": "Input 9",
         },
         {
           "channelPairs": [
@@ -2955,7 +2955,7 @@ exports[`Check 2 M/E Constellation HD (19) 1`] = `
             1,
           ],
           "inputId": 10,
-          "sourceName": "Input 10 1/2",
+          "sourceName": "Input 10",
         },
         {
           "channelPairs": [
@@ -2963,7 +2963,7 @@ exports[`Check 2 M/E Constellation HD (19) 1`] = `
             1,
           ],
           "inputId": 11,
-          "sourceName": "Input 11 1/2",
+          "sourceName": "Input 11",
         },
         {
           "channelPairs": [
@@ -2971,7 +2971,7 @@ exports[`Check 2 M/E Constellation HD (19) 1`] = `
             1,
           ],
           "inputId": 12,
-          "sourceName": "Input 12 1/2",
+          "sourceName": "Input 12",
         },
         {
           "channelPairs": [
@@ -2979,7 +2979,7 @@ exports[`Check 2 M/E Constellation HD (19) 1`] = `
             1,
           ],
           "inputId": 13,
-          "sourceName": "Input 13 1/2",
+          "sourceName": "Input 13",
         },
         {
           "channelPairs": [
@@ -2987,7 +2987,7 @@ exports[`Check 2 M/E Constellation HD (19) 1`] = `
             1,
           ],
           "inputId": 14,
-          "sourceName": "Input 14 1/2",
+          "sourceName": "Input 14",
         },
         {
           "channelPairs": [
@@ -2995,7 +2995,7 @@ exports[`Check 2 M/E Constellation HD (19) 1`] = `
             1,
           ],
           "inputId": 15,
-          "sourceName": "Input 15 1/2",
+          "sourceName": "Input 15",
         },
         {
           "channelPairs": [
@@ -3003,7 +3003,7 @@ exports[`Check 2 M/E Constellation HD (19) 1`] = `
             1,
           ],
           "inputId": 16,
-          "sourceName": "Input 16 1/2",
+          "sourceName": "Input 16",
         },
         {
           "channelPairs": [
@@ -3011,7 +3011,7 @@ exports[`Check 2 M/E Constellation HD (19) 1`] = `
             1,
           ],
           "inputId": 17,
-          "sourceName": "Input 17 1/2",
+          "sourceName": "Input 17",
         },
         {
           "channelPairs": [
@@ -3019,7 +3019,7 @@ exports[`Check 2 M/E Constellation HD (19) 1`] = `
             1,
           ],
           "inputId": 18,
-          "sourceName": "Input 18 1/2",
+          "sourceName": "Input 18",
         },
         {
           "channelPairs": [
@@ -3027,7 +3027,7 @@ exports[`Check 2 M/E Constellation HD (19) 1`] = `
             1,
           ],
           "inputId": 19,
-          "sourceName": "Input 19 1/2",
+          "sourceName": "Input 19",
         },
         {
           "channelPairs": [
@@ -3035,7 +3035,7 @@ exports[`Check 2 M/E Constellation HD (19) 1`] = `
             1,
           ],
           "inputId": 20,
-          "sourceName": "Input 20 1/2",
+          "sourceName": "Input 20",
         },
         {
           "channelPairs": [
@@ -5073,7 +5073,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 1,
-          "sourceName": "Input 1 1/2",
+          "sourceName": "Input 1",
         },
         {
           "channelPairs": [
@@ -5081,7 +5081,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 2,
-          "sourceName": "Input 2 1/2",
+          "sourceName": "Input 2",
         },
         {
           "channelPairs": [
@@ -5089,7 +5089,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 3,
-          "sourceName": "Input 3 1/2",
+          "sourceName": "Input 3",
         },
         {
           "channelPairs": [
@@ -5097,7 +5097,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 4,
-          "sourceName": "Input 4 1/2",
+          "sourceName": "Input 4",
         },
         {
           "channelPairs": [
@@ -5105,7 +5105,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 5,
-          "sourceName": "Input 5 1/2",
+          "sourceName": "Input 5",
         },
         {
           "channelPairs": [
@@ -5113,7 +5113,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 6,
-          "sourceName": "Input 6 1/2",
+          "sourceName": "Input 6",
         },
         {
           "channelPairs": [
@@ -5121,7 +5121,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 7,
-          "sourceName": "Input 7 1/2",
+          "sourceName": "Input 7",
         },
         {
           "channelPairs": [
@@ -5129,7 +5129,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 8,
-          "sourceName": "Input 8 1/2",
+          "sourceName": "Input 8",
         },
         {
           "channelPairs": [
@@ -5137,7 +5137,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 9,
-          "sourceName": "Input 9 1/2",
+          "sourceName": "Input 9",
         },
         {
           "channelPairs": [
@@ -5145,7 +5145,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 10,
-          "sourceName": "Input 10 1/2",
+          "sourceName": "Input 10",
         },
         {
           "channelPairs": [
@@ -5153,7 +5153,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 11,
-          "sourceName": "Input 11 1/2",
+          "sourceName": "Input 11",
         },
         {
           "channelPairs": [
@@ -5161,7 +5161,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 12,
-          "sourceName": "Input 12 1/2",
+          "sourceName": "Input 12",
         },
         {
           "channelPairs": [
@@ -5169,7 +5169,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 13,
-          "sourceName": "Input 13 1/2",
+          "sourceName": "Input 13",
         },
         {
           "channelPairs": [
@@ -5177,7 +5177,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 14,
-          "sourceName": "Input 14 1/2",
+          "sourceName": "Input 14",
         },
         {
           "channelPairs": [
@@ -5185,7 +5185,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 15,
-          "sourceName": "Input 15 1/2",
+          "sourceName": "Input 15",
         },
         {
           "channelPairs": [
@@ -5193,7 +5193,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 16,
-          "sourceName": "Input 16 1/2",
+          "sourceName": "Input 16",
         },
         {
           "channelPairs": [
@@ -5201,7 +5201,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 17,
-          "sourceName": "Input 17 1/2",
+          "sourceName": "Input 17",
         },
         {
           "channelPairs": [
@@ -5209,7 +5209,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 18,
-          "sourceName": "Input 18 1/2",
+          "sourceName": "Input 18",
         },
         {
           "channelPairs": [
@@ -5217,7 +5217,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 19,
-          "sourceName": "Input 19 1/2",
+          "sourceName": "Input 19",
         },
         {
           "channelPairs": [
@@ -5225,7 +5225,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 20,
-          "sourceName": "Input 20 1/2",
+          "sourceName": "Input 20",
         },
         {
           "channelPairs": [
@@ -5233,7 +5233,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 21,
-          "sourceName": "Input 21 1/2",
+          "sourceName": "Input 21",
         },
         {
           "channelPairs": [
@@ -5241,7 +5241,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 22,
-          "sourceName": "Input 22 1/2",
+          "sourceName": "Input 22",
         },
         {
           "channelPairs": [
@@ -5249,7 +5249,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 23,
-          "sourceName": "Input 23 1/2",
+          "sourceName": "Input 23",
         },
         {
           "channelPairs": [
@@ -5257,7 +5257,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 24,
-          "sourceName": "Input 24 1/2",
+          "sourceName": "Input 24",
         },
         {
           "channelPairs": [
@@ -5265,7 +5265,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 25,
-          "sourceName": "Input 25 1/2",
+          "sourceName": "Input 25",
         },
         {
           "channelPairs": [
@@ -5273,7 +5273,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 26,
-          "sourceName": "Input 26 1/2",
+          "sourceName": "Input 26",
         },
         {
           "channelPairs": [
@@ -5281,7 +5281,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 27,
-          "sourceName": "Input 27 1/2",
+          "sourceName": "Input 27",
         },
         {
           "channelPairs": [
@@ -5289,7 +5289,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 28,
-          "sourceName": "Input 28 1/2",
+          "sourceName": "Input 28",
         },
         {
           "channelPairs": [
@@ -5297,7 +5297,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 29,
-          "sourceName": "Input 29 1/2",
+          "sourceName": "Input 29",
         },
         {
           "channelPairs": [
@@ -5305,7 +5305,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 30,
-          "sourceName": "Input 30 1/2",
+          "sourceName": "Input 30",
         },
         {
           "channelPairs": [
@@ -5313,7 +5313,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 31,
-          "sourceName": "Input 31 1/2",
+          "sourceName": "Input 31",
         },
         {
           "channelPairs": [
@@ -5321,7 +5321,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 32,
-          "sourceName": "Input 32 1/2",
+          "sourceName": "Input 32",
         },
         {
           "channelPairs": [
@@ -5329,7 +5329,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 33,
-          "sourceName": "Input 33 1/2",
+          "sourceName": "Input 33",
         },
         {
           "channelPairs": [
@@ -5337,7 +5337,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 34,
-          "sourceName": "Input 34 1/2",
+          "sourceName": "Input 34",
         },
         {
           "channelPairs": [
@@ -5345,7 +5345,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 35,
-          "sourceName": "Input 35 1/2",
+          "sourceName": "Input 35",
         },
         {
           "channelPairs": [
@@ -5353,7 +5353,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 36,
-          "sourceName": "Input 36 1/2",
+          "sourceName": "Input 36",
         },
         {
           "channelPairs": [
@@ -5361,7 +5361,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 37,
-          "sourceName": "Input 37 1/2",
+          "sourceName": "Input 37",
         },
         {
           "channelPairs": [
@@ -5369,7 +5369,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 38,
-          "sourceName": "Input 38 1/2",
+          "sourceName": "Input 38",
         },
         {
           "channelPairs": [
@@ -5377,7 +5377,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 39,
-          "sourceName": "Input 39 1/2",
+          "sourceName": "Input 39",
         },
         {
           "channelPairs": [
@@ -5385,7 +5385,7 @@ exports[`Check 4 M/E Constellation 4K (30) 1`] = `
             1,
           ],
           "inputId": 40,
-          "sourceName": "Input 40 1/2",
+          "sourceName": "Input 40",
         },
         {
           "channelPairs": [
@@ -8087,7 +8087,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 1,
-          "sourceName": "Input 1 1/2",
+          "sourceName": "Input 1",
         },
         {
           "channelPairs": [
@@ -8095,7 +8095,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 2,
-          "sourceName": "Input 2 1/2",
+          "sourceName": "Input 2",
         },
         {
           "channelPairs": [
@@ -8103,7 +8103,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 3,
-          "sourceName": "Input 3 1/2",
+          "sourceName": "Input 3",
         },
         {
           "channelPairs": [
@@ -8111,7 +8111,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 4,
-          "sourceName": "Input 4 1/2",
+          "sourceName": "Input 4",
         },
         {
           "channelPairs": [
@@ -8119,7 +8119,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 5,
-          "sourceName": "Input 5 1/2",
+          "sourceName": "Input 5",
         },
         {
           "channelPairs": [
@@ -8127,7 +8127,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 6,
-          "sourceName": "Input 6 1/2",
+          "sourceName": "Input 6",
         },
         {
           "channelPairs": [
@@ -8135,7 +8135,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 7,
-          "sourceName": "Input 7 1/2",
+          "sourceName": "Input 7",
         },
         {
           "channelPairs": [
@@ -8143,7 +8143,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 8,
-          "sourceName": "Input 8 1/2",
+          "sourceName": "Input 8",
         },
         {
           "channelPairs": [
@@ -8151,7 +8151,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 9,
-          "sourceName": "Input 9 1/2",
+          "sourceName": "Input 9",
         },
         {
           "channelPairs": [
@@ -8159,7 +8159,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 10,
-          "sourceName": "Input 10 1/2",
+          "sourceName": "Input 10",
         },
         {
           "channelPairs": [
@@ -8167,7 +8167,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 11,
-          "sourceName": "Input 11 1/2",
+          "sourceName": "Input 11",
         },
         {
           "channelPairs": [
@@ -8175,7 +8175,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 12,
-          "sourceName": "Input 12 1/2",
+          "sourceName": "Input 12",
         },
         {
           "channelPairs": [
@@ -8183,7 +8183,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 13,
-          "sourceName": "Input 13 1/2",
+          "sourceName": "Input 13",
         },
         {
           "channelPairs": [
@@ -8191,7 +8191,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 14,
-          "sourceName": "Input 14 1/2",
+          "sourceName": "Input 14",
         },
         {
           "channelPairs": [
@@ -8199,7 +8199,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 15,
-          "sourceName": "Input 15 1/2",
+          "sourceName": "Input 15",
         },
         {
           "channelPairs": [
@@ -8207,7 +8207,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 16,
-          "sourceName": "Input 16 1/2",
+          "sourceName": "Input 16",
         },
         {
           "channelPairs": [
@@ -8215,7 +8215,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 17,
-          "sourceName": "Input 17 1/2",
+          "sourceName": "Input 17",
         },
         {
           "channelPairs": [
@@ -8223,7 +8223,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 18,
-          "sourceName": "Input 18 1/2",
+          "sourceName": "Input 18",
         },
         {
           "channelPairs": [
@@ -8231,7 +8231,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 19,
-          "sourceName": "Input 19 1/2",
+          "sourceName": "Input 19",
         },
         {
           "channelPairs": [
@@ -8239,7 +8239,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 20,
-          "sourceName": "Input 20 1/2",
+          "sourceName": "Input 20",
         },
         {
           "channelPairs": [
@@ -8247,7 +8247,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 21,
-          "sourceName": "Input 21 1/2",
+          "sourceName": "Input 21",
         },
         {
           "channelPairs": [
@@ -8255,7 +8255,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 22,
-          "sourceName": "Input 22 1/2",
+          "sourceName": "Input 22",
         },
         {
           "channelPairs": [
@@ -8263,7 +8263,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 23,
-          "sourceName": "Input 23 1/2",
+          "sourceName": "Input 23",
         },
         {
           "channelPairs": [
@@ -8271,7 +8271,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 24,
-          "sourceName": "Input 24 1/2",
+          "sourceName": "Input 24",
         },
         {
           "channelPairs": [
@@ -8279,7 +8279,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 25,
-          "sourceName": "Input 25 1/2",
+          "sourceName": "Input 25",
         },
         {
           "channelPairs": [
@@ -8287,7 +8287,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 26,
-          "sourceName": "Input 26 1/2",
+          "sourceName": "Input 26",
         },
         {
           "channelPairs": [
@@ -8295,7 +8295,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 27,
-          "sourceName": "Input 27 1/2",
+          "sourceName": "Input 27",
         },
         {
           "channelPairs": [
@@ -8303,7 +8303,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 28,
-          "sourceName": "Input 28 1/2",
+          "sourceName": "Input 28",
         },
         {
           "channelPairs": [
@@ -8311,7 +8311,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 29,
-          "sourceName": "Input 29 1/2",
+          "sourceName": "Input 29",
         },
         {
           "channelPairs": [
@@ -8319,7 +8319,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 30,
-          "sourceName": "Input 30 1/2",
+          "sourceName": "Input 30",
         },
         {
           "channelPairs": [
@@ -8327,7 +8327,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 31,
-          "sourceName": "Input 31 1/2",
+          "sourceName": "Input 31",
         },
         {
           "channelPairs": [
@@ -8335,7 +8335,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 32,
-          "sourceName": "Input 32 1/2",
+          "sourceName": "Input 32",
         },
         {
           "channelPairs": [
@@ -8343,7 +8343,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 33,
-          "sourceName": "Input 33 1/2",
+          "sourceName": "Input 33",
         },
         {
           "channelPairs": [
@@ -8351,7 +8351,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 34,
-          "sourceName": "Input 34 1/2",
+          "sourceName": "Input 34",
         },
         {
           "channelPairs": [
@@ -8359,7 +8359,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 35,
-          "sourceName": "Input 35 1/2",
+          "sourceName": "Input 35",
         },
         {
           "channelPairs": [
@@ -8367,7 +8367,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 36,
-          "sourceName": "Input 36 1/2",
+          "sourceName": "Input 36",
         },
         {
           "channelPairs": [
@@ -8375,7 +8375,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 37,
-          "sourceName": "Input 37 1/2",
+          "sourceName": "Input 37",
         },
         {
           "channelPairs": [
@@ -8383,7 +8383,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 38,
-          "sourceName": "Input 38 1/2",
+          "sourceName": "Input 38",
         },
         {
           "channelPairs": [
@@ -8391,7 +8391,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 39,
-          "sourceName": "Input 39 1/2",
+          "sourceName": "Input 39",
         },
         {
           "channelPairs": [
@@ -8399,7 +8399,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 40,
-          "sourceName": "Input 40 1/2",
+          "sourceName": "Input 40",
         },
         {
           "channelPairs": [
@@ -8407,7 +8407,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 41,
-          "sourceName": "Input 41 1/2",
+          "sourceName": "Input 41",
         },
         {
           "channelPairs": [
@@ -8415,7 +8415,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 42,
-          "sourceName": "Input 42 1/2",
+          "sourceName": "Input 42",
         },
         {
           "channelPairs": [
@@ -8423,7 +8423,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 43,
-          "sourceName": "Input 43 1/2",
+          "sourceName": "Input 43",
         },
         {
           "channelPairs": [
@@ -8431,7 +8431,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 44,
-          "sourceName": "Input 44 1/2",
+          "sourceName": "Input 44",
         },
         {
           "channelPairs": [
@@ -8439,7 +8439,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 45,
-          "sourceName": "Input 45 1/2",
+          "sourceName": "Input 45",
         },
         {
           "channelPairs": [
@@ -8447,7 +8447,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 46,
-          "sourceName": "Input 46 1/2",
+          "sourceName": "Input 46",
         },
         {
           "channelPairs": [
@@ -8455,7 +8455,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 47,
-          "sourceName": "Input 47 1/2",
+          "sourceName": "Input 47",
         },
         {
           "channelPairs": [
@@ -8463,7 +8463,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 48,
-          "sourceName": "Input 48 1/2",
+          "sourceName": "Input 48",
         },
         {
           "channelPairs": [
@@ -8471,7 +8471,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 49,
-          "sourceName": "Input 49 1/2",
+          "sourceName": "Input 49",
         },
         {
           "channelPairs": [
@@ -8479,7 +8479,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 50,
-          "sourceName": "Input 50 1/2",
+          "sourceName": "Input 50",
         },
         {
           "channelPairs": [
@@ -8487,7 +8487,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 51,
-          "sourceName": "Input 51 1/2",
+          "sourceName": "Input 51",
         },
         {
           "channelPairs": [
@@ -8495,7 +8495,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 52,
-          "sourceName": "Input 52 1/2",
+          "sourceName": "Input 52",
         },
         {
           "channelPairs": [
@@ -8503,7 +8503,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 53,
-          "sourceName": "Input 53 1/2",
+          "sourceName": "Input 53",
         },
         {
           "channelPairs": [
@@ -8511,7 +8511,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 54,
-          "sourceName": "Input 54 1/2",
+          "sourceName": "Input 54",
         },
         {
           "channelPairs": [
@@ -8519,7 +8519,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 55,
-          "sourceName": "Input 55 1/2",
+          "sourceName": "Input 55",
         },
         {
           "channelPairs": [
@@ -8527,7 +8527,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 56,
-          "sourceName": "Input 56 1/2",
+          "sourceName": "Input 56",
         },
         {
           "channelPairs": [
@@ -8535,7 +8535,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 57,
-          "sourceName": "Input 57 1/2",
+          "sourceName": "Input 57",
         },
         {
           "channelPairs": [
@@ -8543,7 +8543,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 58,
-          "sourceName": "Input 58 1/2",
+          "sourceName": "Input 58",
         },
         {
           "channelPairs": [
@@ -8551,7 +8551,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 59,
-          "sourceName": "Input 59 1/2",
+          "sourceName": "Input 59",
         },
         {
           "channelPairs": [
@@ -8559,7 +8559,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 60,
-          "sourceName": "Input 60 1/2",
+          "sourceName": "Input 60",
         },
         {
           "channelPairs": [
@@ -8567,7 +8567,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 61,
-          "sourceName": "Input 61 1/2",
+          "sourceName": "Input 61",
         },
         {
           "channelPairs": [
@@ -8575,7 +8575,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 62,
-          "sourceName": "Input 62 1/2",
+          "sourceName": "Input 62",
         },
         {
           "channelPairs": [
@@ -8583,7 +8583,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 63,
-          "sourceName": "Input 63 1/2",
+          "sourceName": "Input 63",
         },
         {
           "channelPairs": [
@@ -8591,7 +8591,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 64,
-          "sourceName": "Input 64 1/2",
+          "sourceName": "Input 64",
         },
         {
           "channelPairs": [
@@ -8599,7 +8599,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 65,
-          "sourceName": "Input 65 1/2",
+          "sourceName": "Input 65",
         },
         {
           "channelPairs": [
@@ -8607,7 +8607,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 66,
-          "sourceName": "Input 66 1/2",
+          "sourceName": "Input 66",
         },
         {
           "channelPairs": [
@@ -8615,7 +8615,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 67,
-          "sourceName": "Input 67 1/2",
+          "sourceName": "Input 67",
         },
         {
           "channelPairs": [
@@ -8623,7 +8623,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 68,
-          "sourceName": "Input 68 1/2",
+          "sourceName": "Input 68",
         },
         {
           "channelPairs": [
@@ -8631,7 +8631,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 69,
-          "sourceName": "Input 69 1/2",
+          "sourceName": "Input 69",
         },
         {
           "channelPairs": [
@@ -8639,7 +8639,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 70,
-          "sourceName": "Input 70 1/2",
+          "sourceName": "Input 70",
         },
         {
           "channelPairs": [
@@ -8647,7 +8647,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 71,
-          "sourceName": "Input 71 1/2",
+          "sourceName": "Input 71",
         },
         {
           "channelPairs": [
@@ -8655,7 +8655,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 72,
-          "sourceName": "Input 72 1/2",
+          "sourceName": "Input 72",
         },
         {
           "channelPairs": [
@@ -8663,7 +8663,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 73,
-          "sourceName": "Input 73 1/2",
+          "sourceName": "Input 73",
         },
         {
           "channelPairs": [
@@ -8671,7 +8671,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 74,
-          "sourceName": "Input 74 1/2",
+          "sourceName": "Input 74",
         },
         {
           "channelPairs": [
@@ -8679,7 +8679,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 75,
-          "sourceName": "Input 75 1/2",
+          "sourceName": "Input 75",
         },
         {
           "channelPairs": [
@@ -8687,7 +8687,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 76,
-          "sourceName": "Input 76 1/2",
+          "sourceName": "Input 76",
         },
         {
           "channelPairs": [
@@ -8695,7 +8695,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 77,
-          "sourceName": "Input 77 1/2",
+          "sourceName": "Input 77",
         },
         {
           "channelPairs": [
@@ -8703,7 +8703,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 78,
-          "sourceName": "Input 78 1/2",
+          "sourceName": "Input 78",
         },
         {
           "channelPairs": [
@@ -8711,7 +8711,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 79,
-          "sourceName": "Input 79 1/2",
+          "sourceName": "Input 79",
         },
         {
           "channelPairs": [
@@ -8719,7 +8719,7 @@ exports[`Check 4 M/E Constellation 4K Plus (31) 1`] = `
             1,
           ],
           "inputId": 80,
-          "sourceName": "Input 80 1/2",
+          "sourceName": "Input 80",
         },
         {
           "channelPairs": [
@@ -12045,7 +12045,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 1,
-          "sourceName": "Input 1 1/2",
+          "sourceName": "Input 1",
         },
         {
           "channelPairs": [
@@ -12053,7 +12053,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 2,
-          "sourceName": "Input 2 1/2",
+          "sourceName": "Input 2",
         },
         {
           "channelPairs": [
@@ -12061,7 +12061,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 3,
-          "sourceName": "Input 3 1/2",
+          "sourceName": "Input 3",
         },
         {
           "channelPairs": [
@@ -12069,7 +12069,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 4,
-          "sourceName": "Input 4 1/2",
+          "sourceName": "Input 4",
         },
         {
           "channelPairs": [
@@ -12077,7 +12077,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 5,
-          "sourceName": "Input 5 1/2",
+          "sourceName": "Input 5",
         },
         {
           "channelPairs": [
@@ -12085,7 +12085,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 6,
-          "sourceName": "Input 6 1/2",
+          "sourceName": "Input 6",
         },
         {
           "channelPairs": [
@@ -12093,7 +12093,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 7,
-          "sourceName": "Input 7 1/2",
+          "sourceName": "Input 7",
         },
         {
           "channelPairs": [
@@ -12101,7 +12101,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 8,
-          "sourceName": "Input 8 1/2",
+          "sourceName": "Input 8",
         },
         {
           "channelPairs": [
@@ -12109,7 +12109,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 9,
-          "sourceName": "Input 9 1/2",
+          "sourceName": "Input 9",
         },
         {
           "channelPairs": [
@@ -12117,7 +12117,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 10,
-          "sourceName": "Input 10 1/2",
+          "sourceName": "Input 10",
         },
         {
           "channelPairs": [
@@ -12125,7 +12125,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 11,
-          "sourceName": "Input 11 1/2",
+          "sourceName": "Input 11",
         },
         {
           "channelPairs": [
@@ -12133,7 +12133,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 12,
-          "sourceName": "Input 12 1/2",
+          "sourceName": "Input 12",
         },
         {
           "channelPairs": [
@@ -12141,7 +12141,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 13,
-          "sourceName": "Input 13 1/2",
+          "sourceName": "Input 13",
         },
         {
           "channelPairs": [
@@ -12149,7 +12149,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 14,
-          "sourceName": "Input 14 1/2",
+          "sourceName": "Input 14",
         },
         {
           "channelPairs": [
@@ -12157,7 +12157,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 15,
-          "sourceName": "Input 15 1/2",
+          "sourceName": "Input 15",
         },
         {
           "channelPairs": [
@@ -12165,7 +12165,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 16,
-          "sourceName": "Input 16 1/2",
+          "sourceName": "Input 16",
         },
         {
           "channelPairs": [
@@ -12173,7 +12173,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 17,
-          "sourceName": "Input 17 1/2",
+          "sourceName": "Input 17",
         },
         {
           "channelPairs": [
@@ -12181,7 +12181,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 18,
-          "sourceName": "Input 18 1/2",
+          "sourceName": "Input 18",
         },
         {
           "channelPairs": [
@@ -12189,7 +12189,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 19,
-          "sourceName": "Input 19 1/2",
+          "sourceName": "Input 19",
         },
         {
           "channelPairs": [
@@ -12197,7 +12197,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 20,
-          "sourceName": "Input 20 1/2",
+          "sourceName": "Input 20",
         },
         {
           "channelPairs": [
@@ -12205,7 +12205,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 21,
-          "sourceName": "Input 21 1/2",
+          "sourceName": "Input 21",
         },
         {
           "channelPairs": [
@@ -12213,7 +12213,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 22,
-          "sourceName": "Input 22 1/2",
+          "sourceName": "Input 22",
         },
         {
           "channelPairs": [
@@ -12221,7 +12221,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 23,
-          "sourceName": "Input 23 1/2",
+          "sourceName": "Input 23",
         },
         {
           "channelPairs": [
@@ -12229,7 +12229,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 24,
-          "sourceName": "Input 24 1/2",
+          "sourceName": "Input 24",
         },
         {
           "channelPairs": [
@@ -12237,7 +12237,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 25,
-          "sourceName": "Input 25 1/2",
+          "sourceName": "Input 25",
         },
         {
           "channelPairs": [
@@ -12245,7 +12245,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 26,
-          "sourceName": "Input 26 1/2",
+          "sourceName": "Input 26",
         },
         {
           "channelPairs": [
@@ -12253,7 +12253,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 27,
-          "sourceName": "Input 27 1/2",
+          "sourceName": "Input 27",
         },
         {
           "channelPairs": [
@@ -12261,7 +12261,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 28,
-          "sourceName": "Input 28 1/2",
+          "sourceName": "Input 28",
         },
         {
           "channelPairs": [
@@ -12269,7 +12269,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 29,
-          "sourceName": "Input 29 1/2",
+          "sourceName": "Input 29",
         },
         {
           "channelPairs": [
@@ -12277,7 +12277,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 30,
-          "sourceName": "Input 30 1/2",
+          "sourceName": "Input 30",
         },
         {
           "channelPairs": [
@@ -12285,7 +12285,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 31,
-          "sourceName": "Input 31 1/2",
+          "sourceName": "Input 31",
         },
         {
           "channelPairs": [
@@ -12293,7 +12293,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 32,
-          "sourceName": "Input 32 1/2",
+          "sourceName": "Input 32",
         },
         {
           "channelPairs": [
@@ -12301,7 +12301,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 33,
-          "sourceName": "Input 33 1/2",
+          "sourceName": "Input 33",
         },
         {
           "channelPairs": [
@@ -12309,7 +12309,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 34,
-          "sourceName": "Input 34 1/2",
+          "sourceName": "Input 34",
         },
         {
           "channelPairs": [
@@ -12317,7 +12317,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 35,
-          "sourceName": "Input 35 1/2",
+          "sourceName": "Input 35",
         },
         {
           "channelPairs": [
@@ -12325,7 +12325,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 36,
-          "sourceName": "Input 36 1/2",
+          "sourceName": "Input 36",
         },
         {
           "channelPairs": [
@@ -12333,7 +12333,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 37,
-          "sourceName": "Input 37 1/2",
+          "sourceName": "Input 37",
         },
         {
           "channelPairs": [
@@ -12341,7 +12341,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 38,
-          "sourceName": "Input 38 1/2",
+          "sourceName": "Input 38",
         },
         {
           "channelPairs": [
@@ -12349,7 +12349,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 39,
-          "sourceName": "Input 39 1/2",
+          "sourceName": "Input 39",
         },
         {
           "channelPairs": [
@@ -12357,7 +12357,7 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
             1,
           ],
           "inputId": 40,
-          "sourceName": "Input 40 1/2",
+          "sourceName": "Input 40",
         },
         {
           "channelPairs": [
@@ -13912,6 +13912,4450 @@ exports[`Check 4 M/E Constellation HD (20) 1`] = `
 }
 `;
 
+exports[`Check 4 M/E Constellation IP Plus (35) 1`] = `
+{
+  "DSKs": 4,
+  "DVEs": 1,
+  "MEs": 4,
+  "MVs": 4,
+  "SSrc": 2,
+  "USKs": 4,
+  "displayClock": 1,
+  "fairlightAudio": {
+    "audioRouting": {
+      "outputs": [
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2001,
+          "outputName": "Aux 1",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2002,
+          "outputName": "Aux 2",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2003,
+          "outputName": "Aux 3",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2004,
+          "outputName": "Aux 4",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2005,
+          "outputName": "Aux 5",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2006,
+          "outputName": "Aux 6",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2007,
+          "outputName": "Aux 7",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2008,
+          "outputName": "Aux 8",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2009,
+          "outputName": "Aux 9",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2010,
+          "outputName": "Aux 10",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2011,
+          "outputName": "Aux 11",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2012,
+          "outputName": "Aux 12",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2013,
+          "outputName": "Aux 13",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2014,
+          "outputName": "Aux 14",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2015,
+          "outputName": "Aux 15",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2016,
+          "outputName": "Aux 16",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2017,
+          "outputName": "Aux 17",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2018,
+          "outputName": "Aux 18",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2019,
+          "outputName": "Aux 19",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2020,
+          "outputName": "Aux 20",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2021,
+          "outputName": "Aux 21",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2022,
+          "outputName": "Aux 22",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2023,
+          "outputName": "Aux 23",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2024,
+          "outputName": "Aux 24",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2025,
+          "outputName": "Aux 25",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2026,
+          "outputName": "Aux 26",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2027,
+          "outputName": "Aux 27",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2028,
+          "outputName": "Aux 28",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2029,
+          "outputName": "Aux 29",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2030,
+          "outputName": "Aux 30",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2031,
+          "outputName": "Aux 31",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2032,
+          "outputName": "Aux 32",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2033,
+          "outputName": "Aux 33",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2034,
+          "outputName": "Aux 34",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2035,
+          "outputName": "Aux 35",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2036,
+          "outputName": "Aux 36",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2037,
+          "outputName": "Aux 37",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2038,
+          "outputName": "Aux 38",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2039,
+          "outputName": "Aux 39",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2040,
+          "outputName": "Aux 40",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2041,
+          "outputName": "Aux 41",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2042,
+          "outputName": "Aux 42",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2043,
+          "outputName": "Aux 43",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2044,
+          "outputName": "Aux 44",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2045,
+          "outputName": "Aux 45",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2046,
+          "outputName": "Aux 46",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2047,
+          "outputName": "Aux 47",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2048,
+          "outputName": "Aux 48",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2049,
+          "outputName": "Aux 49",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2050,
+          "outputName": "Aux 50",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2051,
+          "outputName": "Aux 51",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2052,
+          "outputName": "Aux 52",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2053,
+          "outputName": "Aux 53",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2054,
+          "outputName": "Aux 54",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2055,
+          "outputName": "Aux 55",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2056,
+          "outputName": "Aux 56",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2057,
+          "outputName": "Aux 57",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2058,
+          "outputName": "Aux 58",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2059,
+          "outputName": "Aux 59",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2060,
+          "outputName": "Aux 60",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2061,
+          "outputName": "Aux 61",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2062,
+          "outputName": "Aux 62",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2063,
+          "outputName": "Aux 63",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "outputId": 2064,
+          "outputName": "Aux 64",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 6001,
+          "outputName": "Headphones",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7001,
+          "outputName": "USB Audio 1/2",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7002,
+          "outputName": "USB Audio 3/4",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7003,
+          "outputName": "USB Audio 5/6",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7004,
+          "outputName": "USB Audio 7/8",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7005,
+          "outputName": "USB Audio 9/10",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7006,
+          "outputName": "USB Audio 11/12",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7007,
+          "outputName": "USB Audio 13/14",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7008,
+          "outputName": "USB Audio 15/16",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7009,
+          "outputName": "USB Audio 17/18",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7010,
+          "outputName": "USB Audio 19/20",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7011,
+          "outputName": "USB Audio 21/22",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7012,
+          "outputName": "USB Audio 23/24",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7013,
+          "outputName": "USB Audio 25/26",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7014,
+          "outputName": "USB Audio 27/28",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7015,
+          "outputName": "USB Audio 29/30",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7016,
+          "outputName": "USB Audio 31/32",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7017,
+          "outputName": "USB Audio 33/34",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7018,
+          "outputName": "USB Audio 35/36",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7019,
+          "outputName": "USB Audio 37/38",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7020,
+          "outputName": "USB Audio 39/40",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7021,
+          "outputName": "USB Audio 41/42",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7022,
+          "outputName": "USB Audio 43/44",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7023,
+          "outputName": "USB Audio 45/46",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7024,
+          "outputName": "USB Audio 47/48",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7025,
+          "outputName": "USB Audio 49/50",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7026,
+          "outputName": "USB Audio 51/52",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7027,
+          "outputName": "USB Audio 53/54",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7028,
+          "outputName": "USB Audio 55/56",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7029,
+          "outputName": "USB Audio 57/58",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7030,
+          "outputName": "USB Audio 59/60",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7031,
+          "outputName": "USB Audio 61/62",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "outputId": 7032,
+          "outputName": "USB Audio 63/64",
+        },
+      ],
+      "sources": [
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 0,
+          "sourceName": "No Audio",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 1,
+          "sourceName": "Input 1",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 2,
+          "sourceName": "Input 2",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 3,
+          "sourceName": "Input 3",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 4,
+          "sourceName": "Input 4",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 5,
+          "sourceName": "Input 5",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 6,
+          "sourceName": "Input 6",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 7,
+          "sourceName": "Input 7",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 8,
+          "sourceName": "Input 8",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 9,
+          "sourceName": "Input 9",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 10,
+          "sourceName": "Input 10",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 11,
+          "sourceName": "Input 11",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 12,
+          "sourceName": "Input 12",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 13,
+          "sourceName": "Input 13",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 14,
+          "sourceName": "Input 14",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 15,
+          "sourceName": "Input 15",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 16,
+          "sourceName": "Input 16",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 17,
+          "sourceName": "Input 17",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 18,
+          "sourceName": "Input 18",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 19,
+          "sourceName": "Input 19",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 20,
+          "sourceName": "Input 20",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 21,
+          "sourceName": "Input 21",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 22,
+          "sourceName": "Input 22",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 23,
+          "sourceName": "Input 23",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 24,
+          "sourceName": "Input 24",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 25,
+          "sourceName": "Input 25",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 26,
+          "sourceName": "Input 26",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 27,
+          "sourceName": "Input 27",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 28,
+          "sourceName": "Input 28",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 29,
+          "sourceName": "Input 29",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 30,
+          "sourceName": "Input 30",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 31,
+          "sourceName": "Input 31",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 32,
+          "sourceName": "Input 32",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 33,
+          "sourceName": "Input 33",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 34,
+          "sourceName": "Input 34",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 35,
+          "sourceName": "Input 35",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 36,
+          "sourceName": "Input 36",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 37,
+          "sourceName": "Input 37",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 38,
+          "sourceName": "Input 38",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 39,
+          "sourceName": "Input 39",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 40,
+          "sourceName": "Input 40",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 41,
+          "sourceName": "Input 41",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 42,
+          "sourceName": "Input 42",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 43,
+          "sourceName": "Input 43",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 44,
+          "sourceName": "Input 44",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 45,
+          "sourceName": "Input 45",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 46,
+          "sourceName": "Input 46",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 47,
+          "sourceName": "Input 47",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 48,
+          "sourceName": "Input 48",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 49,
+          "sourceName": "Input 49",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 50,
+          "sourceName": "Input 50",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 51,
+          "sourceName": "Input 51",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 52,
+          "sourceName": "Input 52",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 53,
+          "sourceName": "Input 53",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 54,
+          "sourceName": "Input 54",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 55,
+          "sourceName": "Input 55",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 56,
+          "sourceName": "Input 56",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 57,
+          "sourceName": "Input 57",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 58,
+          "sourceName": "Input 58",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 59,
+          "sourceName": "Input 59",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 60,
+          "sourceName": "Input 60",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 61,
+          "sourceName": "Input 61",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 62,
+          "sourceName": "Input 62",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 63,
+          "sourceName": "Input 63",
+        },
+        {
+          "channelPairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+          ],
+          "inputId": 64,
+          "sourceName": "Input 64",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2001,
+          "sourceName": "Media Player 1",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2002,
+          "sourceName": "Media Player 2",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2003,
+          "sourceName": "Media Player 3",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2004,
+          "sourceName": "Media Player 4",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2101,
+          "sourceName": "Production Talkback",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2102,
+          "sourceName": "Engineering Talkback",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2201,
+          "sourceName": "Monitor",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2301,
+          "sourceName": "Program",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2801,
+          "sourceName": "Mix Minus 1",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2802,
+          "sourceName": "Mix Minus 2",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2803,
+          "sourceName": "Mix Minus 3",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2804,
+          "sourceName": "Mix Minus 4",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2805,
+          "sourceName": "Mix Minus 5",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2806,
+          "sourceName": "Mix Minus 6",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2807,
+          "sourceName": "Mix Minus 7",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2808,
+          "sourceName": "Mix Minus 8",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2809,
+          "sourceName": "Mix Minus 9",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2810,
+          "sourceName": "Mix Minus 10",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2811,
+          "sourceName": "Mix Minus 11",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2812,
+          "sourceName": "Mix Minus 12",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2813,
+          "sourceName": "Mix Minus 13",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2814,
+          "sourceName": "Mix Minus 14",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2815,
+          "sourceName": "Mix Minus 15",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2816,
+          "sourceName": "Mix Minus 16",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2817,
+          "sourceName": "Mix Minus 17",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2818,
+          "sourceName": "Mix Minus 18",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2819,
+          "sourceName": "Mix Minus 19",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2820,
+          "sourceName": "Mix Minus 20",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2821,
+          "sourceName": "Mix Minus 21",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2822,
+          "sourceName": "Mix Minus 22",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2823,
+          "sourceName": "Mix Minus 23",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2824,
+          "sourceName": "Mix Minus 24",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2825,
+          "sourceName": "Mix Minus 25",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2826,
+          "sourceName": "Mix Minus 26",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2827,
+          "sourceName": "Mix Minus 27",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2828,
+          "sourceName": "Mix Minus 28",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2829,
+          "sourceName": "Mix Minus 29",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2830,
+          "sourceName": "Mix Minus 30",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2831,
+          "sourceName": "Mix Minus 31",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2832,
+          "sourceName": "Mix Minus 32",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2833,
+          "sourceName": "Mix Minus 33",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2834,
+          "sourceName": "Mix Minus 34",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2835,
+          "sourceName": "Mix Minus 35",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2836,
+          "sourceName": "Mix Minus 36",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2837,
+          "sourceName": "Mix Minus 37",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2838,
+          "sourceName": "Mix Minus 38",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2839,
+          "sourceName": "Mix Minus 39",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2840,
+          "sourceName": "Mix Minus 40",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2841,
+          "sourceName": "Mix Minus 41",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2842,
+          "sourceName": "Mix Minus 42",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2843,
+          "sourceName": "Mix Minus 43",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2844,
+          "sourceName": "Mix Minus 44",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2845,
+          "sourceName": "Mix Minus 45",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2846,
+          "sourceName": "Mix Minus 46",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2847,
+          "sourceName": "Mix Minus 47",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2848,
+          "sourceName": "Mix Minus 48",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2849,
+          "sourceName": "Mix Minus 49",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2850,
+          "sourceName": "Mix Minus 50",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2851,
+          "sourceName": "Mix Minus 51",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2852,
+          "sourceName": "Mix Minus 52",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2853,
+          "sourceName": "Mix Minus 53",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2854,
+          "sourceName": "Mix Minus 54",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2855,
+          "sourceName": "Mix Minus 55",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2856,
+          "sourceName": "Mix Minus 56",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2857,
+          "sourceName": "Mix Minus 57",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2858,
+          "sourceName": "Mix Minus 58",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2859,
+          "sourceName": "Mix Minus 59",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2860,
+          "sourceName": "Mix Minus 60",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2861,
+          "sourceName": "Mix Minus 61",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2862,
+          "sourceName": "Mix Minus 62",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2863,
+          "sourceName": "Mix Minus 63",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 2864,
+          "sourceName": "Mix Minus 64",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4001,
+          "sourceName": "USB 1",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4002,
+          "sourceName": "USB 2",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4003,
+          "sourceName": "USB 3",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4004,
+          "sourceName": "USB 4",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4005,
+          "sourceName": "USB 5",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4006,
+          "sourceName": "USB 6",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4007,
+          "sourceName": "USB 7",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4008,
+          "sourceName": "USB 8",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4009,
+          "sourceName": "USB 9",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4010,
+          "sourceName": "USB 10",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4011,
+          "sourceName": "USB 11",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4012,
+          "sourceName": "USB 12",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4013,
+          "sourceName": "USB 13",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4014,
+          "sourceName": "USB 14",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4015,
+          "sourceName": "USB 15",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4016,
+          "sourceName": "USB 16",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4017,
+          "sourceName": "USB 17",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4018,
+          "sourceName": "USB 18",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4019,
+          "sourceName": "USB 19",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4020,
+          "sourceName": "USB 20",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4021,
+          "sourceName": "USB 21",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4022,
+          "sourceName": "USB 22",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4023,
+          "sourceName": "USB 23",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4024,
+          "sourceName": "USB 24",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4025,
+          "sourceName": "USB 25",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4026,
+          "sourceName": "USB 26",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4027,
+          "sourceName": "USB 27",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4028,
+          "sourceName": "USB 28",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4029,
+          "sourceName": "USB 29",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4030,
+          "sourceName": "USB 30",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4031,
+          "sourceName": "USB 31",
+        },
+        {
+          "channelPairs": [
+            0,
+          ],
+          "inputId": 4032,
+          "sourceName": "USB 32",
+        },
+      ],
+    },
+    "inputs": [
+      {
+        "id": 1,
+        "portType": 1,
+      },
+      {
+        "id": 2,
+        "portType": 1,
+      },
+      {
+        "id": 3,
+        "portType": 1,
+      },
+      {
+        "id": 4,
+        "portType": 1,
+      },
+      {
+        "id": 5,
+        "portType": 1,
+      },
+      {
+        "id": 6,
+        "portType": 1,
+      },
+      {
+        "id": 7,
+        "portType": 1,
+      },
+      {
+        "id": 8,
+        "portType": 1,
+      },
+      {
+        "id": 9,
+        "portType": 1,
+      },
+      {
+        "id": 10,
+        "portType": 1,
+      },
+      {
+        "id": 11,
+        "portType": 1,
+      },
+      {
+        "id": 12,
+        "portType": 1,
+      },
+      {
+        "id": 13,
+        "portType": 1,
+      },
+      {
+        "id": 14,
+        "portType": 1,
+      },
+      {
+        "id": 15,
+        "portType": 1,
+      },
+      {
+        "id": 16,
+        "portType": 1,
+      },
+      {
+        "id": 17,
+        "portType": 1,
+      },
+      {
+        "id": 18,
+        "portType": 1,
+      },
+      {
+        "id": 19,
+        "portType": 1,
+      },
+      {
+        "id": 20,
+        "portType": 1,
+      },
+      {
+        "id": 21,
+        "portType": 1,
+      },
+      {
+        "id": 22,
+        "portType": 1,
+      },
+      {
+        "id": 23,
+        "portType": 1,
+      },
+      {
+        "id": 24,
+        "portType": 1,
+      },
+      {
+        "id": 25,
+        "portType": 1,
+      },
+      {
+        "id": 26,
+        "portType": 1,
+      },
+      {
+        "id": 27,
+        "portType": 1,
+      },
+      {
+        "id": 28,
+        "portType": 1,
+      },
+      {
+        "id": 29,
+        "portType": 1,
+      },
+      {
+        "id": 30,
+        "portType": 1,
+      },
+      {
+        "id": 31,
+        "portType": 1,
+      },
+      {
+        "id": 32,
+        "portType": 1,
+      },
+      {
+        "id": 33,
+        "portType": 1,
+      },
+      {
+        "id": 34,
+        "portType": 1,
+      },
+      {
+        "id": 35,
+        "portType": 1,
+      },
+      {
+        "id": 36,
+        "portType": 1,
+      },
+      {
+        "id": 37,
+        "portType": 1,
+      },
+      {
+        "id": 38,
+        "portType": 1,
+      },
+      {
+        "id": 39,
+        "portType": 1,
+      },
+      {
+        "id": 40,
+        "portType": 1,
+      },
+      {
+        "id": 41,
+        "portType": 1,
+      },
+      {
+        "id": 42,
+        "portType": 1,
+      },
+      {
+        "id": 43,
+        "portType": 1,
+      },
+      {
+        "id": 44,
+        "portType": 1,
+      },
+      {
+        "id": 45,
+        "portType": 1,
+      },
+      {
+        "id": 46,
+        "portType": 1,
+      },
+      {
+        "id": 47,
+        "portType": 1,
+      },
+      {
+        "id": 48,
+        "portType": 1,
+      },
+      {
+        "id": 49,
+        "portType": 1,
+      },
+      {
+        "id": 50,
+        "portType": 1,
+      },
+      {
+        "id": 51,
+        "portType": 1,
+      },
+      {
+        "id": 52,
+        "portType": 1,
+      },
+      {
+        "id": 53,
+        "portType": 1,
+      },
+      {
+        "id": 54,
+        "portType": 1,
+      },
+      {
+        "id": 55,
+        "portType": 1,
+      },
+      {
+        "id": 56,
+        "portType": 1,
+      },
+      {
+        "id": 57,
+        "portType": 1,
+      },
+      {
+        "id": 58,
+        "portType": 1,
+      },
+      {
+        "id": 59,
+        "portType": 1,
+      },
+      {
+        "id": 60,
+        "portType": 1,
+      },
+      {
+        "id": 61,
+        "portType": 1,
+      },
+      {
+        "id": 62,
+        "portType": 1,
+      },
+      {
+        "id": 63,
+        "portType": 1,
+      },
+      {
+        "id": 64,
+        "portType": 1,
+      },
+      {
+        "id": 2001,
+        "portType": 256,
+      },
+      {
+        "id": 2002,
+        "portType": 256,
+      },
+      {
+        "id": 2003,
+        "portType": 256,
+      },
+      {
+        "id": 2004,
+        "portType": 256,
+      },
+    ],
+    "monitor": "split",
+  },
+  "id": 35,
+  "inputs": [
+    {
+      "id": 0,
+      "meAvailability": 15,
+      "portType": 1,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 1,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 2,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 3,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 4,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 5,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 6,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 7,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 8,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 9,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 10,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 11,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 12,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 13,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 14,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 15,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 16,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 17,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 18,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 19,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 20,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 21,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 22,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 23,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 24,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 25,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 26,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 27,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 28,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 29,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 30,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 31,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 32,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 33,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 34,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 35,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 36,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 37,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 38,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 39,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 40,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 41,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 42,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 43,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 44,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 45,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 46,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 47,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 48,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 49,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 50,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 51,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 52,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 53,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 54,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 55,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 56,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 57,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 58,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 59,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 60,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 61,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 62,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 63,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 64,
+      "meAvailability": 15,
+      "portType": 0,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 1000,
+      "meAvailability": 15,
+      "portType": 2,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 2001,
+      "meAvailability": 15,
+      "portType": 3,
+      "sourceAvailability": 15,
+    },
+    {
+      "id": 2002,
+      "meAvailability": 15,
+      "portType": 3,
+      "sourceAvailability": 15,
+    },
+    {
+      "id": 3010,
+      "meAvailability": 15,
+      "portType": 4,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 3011,
+      "meAvailability": 15,
+      "portType": 5,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 3020,
+      "meAvailability": 15,
+      "portType": 4,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 3021,
+      "meAvailability": 15,
+      "portType": 5,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 3030,
+      "meAvailability": 15,
+      "portType": 4,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 3031,
+      "meAvailability": 15,
+      "portType": 5,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 3040,
+      "meAvailability": 15,
+      "portType": 4,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 3041,
+      "meAvailability": 15,
+      "portType": 5,
+      "sourceAvailability": 31,
+    },
+    {
+      "id": 4010,
+      "meAvailability": 0,
+      "portType": 130,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 4020,
+      "meAvailability": 0,
+      "portType": 130,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 4030,
+      "meAvailability": 0,
+      "portType": 130,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 4040,
+      "meAvailability": 0,
+      "portType": 130,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 4050,
+      "meAvailability": 0,
+      "portType": 130,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 4060,
+      "meAvailability": 0,
+      "portType": 130,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 4070,
+      "meAvailability": 0,
+      "portType": 130,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 4080,
+      "meAvailability": 0,
+      "portType": 130,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 4090,
+      "meAvailability": 0,
+      "portType": 130,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 4100,
+      "meAvailability": 0,
+      "portType": 130,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 4110,
+      "meAvailability": 0,
+      "portType": 130,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 4120,
+      "meAvailability": 0,
+      "portType": 130,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 4130,
+      "meAvailability": 0,
+      "portType": 130,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 4140,
+      "meAvailability": 0,
+      "portType": 130,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 4150,
+      "meAvailability": 0,
+      "portType": 130,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 4160,
+      "meAvailability": 0,
+      "portType": 130,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 5010,
+      "meAvailability": 0,
+      "portType": 130,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 5020,
+      "meAvailability": 0,
+      "portType": 130,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 5030,
+      "meAvailability": 0,
+      "portType": 130,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 5040,
+      "meAvailability": 0,
+      "portType": 130,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 6000,
+      "meAvailability": 15,
+      "portType": 6,
+      "sourceAvailability": 27,
+    },
+    {
+      "id": 6001,
+      "meAvailability": 15,
+      "portType": 6,
+      "sourceAvailability": 27,
+    },
+    {
+      "id": 7001,
+      "meAvailability": 0,
+      "portType": 128,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 7002,
+      "meAvailability": 0,
+      "portType": 128,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 7003,
+      "meAvailability": 0,
+      "portType": 128,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 7004,
+      "meAvailability": 0,
+      "portType": 128,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 7005,
+      "meAvailability": 0,
+      "portType": 128,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 7006,
+      "meAvailability": 0,
+      "portType": 128,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 7007,
+      "meAvailability": 0,
+      "portType": 128,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 7008,
+      "meAvailability": 0,
+      "portType": 128,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 7009,
+      "meAvailability": 0,
+      "portType": 128,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 7010,
+      "meAvailability": 0,
+      "portType": 128,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 7011,
+      "meAvailability": 0,
+      "portType": 128,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 7012,
+      "meAvailability": 0,
+      "portType": 128,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 8001,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8002,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8003,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8004,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8005,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8006,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8007,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8008,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8009,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8010,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8011,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8012,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8013,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8014,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8015,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8016,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8017,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8018,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8019,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8020,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8021,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8022,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8023,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8024,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8025,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8026,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8027,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8028,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8029,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8030,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8031,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8032,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8033,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8034,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8035,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8036,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8037,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8038,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8039,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8040,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8041,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8042,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8043,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8044,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8045,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8046,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8047,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8048,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8049,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8050,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8051,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8052,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8053,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8054,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8055,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8056,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8057,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8058,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8059,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8060,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8061,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8062,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8063,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 8064,
+      "meAvailability": 0,
+      "portType": 129,
+      "sourceAvailability": 2,
+    },
+    {
+      "id": 9001,
+      "meAvailability": 0,
+      "portType": 131,
+      "sourceAvailability": 129,
+    },
+    {
+      "id": 9002,
+      "meAvailability": 0,
+      "portType": 131,
+      "sourceAvailability": 129,
+    },
+    {
+      "id": 9003,
+      "meAvailability": 0,
+      "portType": 131,
+      "sourceAvailability": 129,
+    },
+    {
+      "id": 9004,
+      "meAvailability": 0,
+      "portType": 131,
+      "sourceAvailability": 129,
+    },
+    {
+      "id": 10010,
+      "meAvailability": 0,
+      "portType": 128,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 10011,
+      "meAvailability": 0,
+      "portType": 128,
+      "sourceAvailability": 3,
+    },
+    {
+      "id": 10020,
+      "meAvailability": 1,
+      "portType": 128,
+      "sourceAvailability": 11,
+    },
+    {
+      "id": 10021,
+      "meAvailability": 1,
+      "portType": 128,
+      "sourceAvailability": 11,
+    },
+    {
+      "id": 10030,
+      "meAvailability": 3,
+      "portType": 128,
+      "sourceAvailability": 11,
+    },
+    {
+      "id": 10031,
+      "meAvailability": 3,
+      "portType": 128,
+      "sourceAvailability": 11,
+    },
+    {
+      "id": 10040,
+      "meAvailability": 7,
+      "portType": 128,
+      "sourceAvailability": 11,
+    },
+    {
+      "id": 10041,
+      "meAvailability": 7,
+      "portType": 128,
+      "sourceAvailability": 11,
+    },
+  ],
+  "label": "4 M/E Constellation IP Plus",
+  "macros": 100,
+  "media": {
+    "captureStills": true,
+    "clips": 4,
+    "players": 4,
+    "stills": 96,
+  },
+  "multiviewerFullGrid": true,
+  "multiviewerOverlay": true,
+  "outputs": [
+    {
+      "id": 0,
+      "name": "Output 1",
+    },
+    {
+      "id": 1,
+      "name": "Output 2",
+    },
+    {
+      "id": 2,
+      "name": "Output 3",
+    },
+    {
+      "id": 3,
+      "name": "Output 4",
+    },
+    {
+      "id": 4,
+      "name": "Output 5",
+    },
+    {
+      "id": 5,
+      "name": "Output 6",
+    },
+    {
+      "id": 6,
+      "name": "Output 7",
+    },
+    {
+      "id": 7,
+      "name": "Output 8",
+    },
+    {
+      "id": 8,
+      "name": "Output 9",
+    },
+    {
+      "id": 9,
+      "name": "Output 10",
+    },
+    {
+      "id": 10,
+      "name": "Output 11",
+    },
+    {
+      "id": 11,
+      "name": "Output 12",
+    },
+    {
+      "id": 12,
+      "name": "Output 13",
+    },
+    {
+      "id": 13,
+      "name": "Output 14",
+    },
+    {
+      "id": 14,
+      "name": "Output 15",
+    },
+    {
+      "id": 15,
+      "name": "Output 16",
+    },
+    {
+      "id": 16,
+      "name": "Output 17",
+    },
+    {
+      "id": 17,
+      "name": "Output 18",
+    },
+    {
+      "id": 18,
+      "name": "Output 19",
+    },
+    {
+      "id": 19,
+      "name": "Output 20",
+    },
+    {
+      "id": 20,
+      "name": "Output 21",
+    },
+    {
+      "id": 21,
+      "name": "Output 22",
+    },
+    {
+      "id": 22,
+      "name": "Output 23",
+    },
+    {
+      "id": 23,
+      "name": "Output 24",
+    },
+    {
+      "id": 24,
+      "name": "Output 25",
+    },
+    {
+      "id": 25,
+      "name": "Output 26",
+    },
+    {
+      "id": 26,
+      "name": "Output 27",
+    },
+    {
+      "id": 27,
+      "name": "Output 28",
+    },
+    {
+      "id": 28,
+      "name": "Output 29",
+    },
+    {
+      "id": 29,
+      "name": "Output 30",
+    },
+    {
+      "id": 30,
+      "name": "Output 31",
+    },
+    {
+      "id": 31,
+      "name": "Output 32",
+    },
+    {
+      "id": 32,
+      "name": "Output 33",
+    },
+    {
+      "id": 33,
+      "name": "Output 34",
+    },
+    {
+      "id": 34,
+      "name": "Output 35",
+    },
+    {
+      "id": 35,
+      "name": "Output 36",
+    },
+    {
+      "id": 36,
+      "name": "Output 37",
+    },
+    {
+      "id": 37,
+      "name": "Output 38",
+    },
+    {
+      "id": 38,
+      "name": "Output 39",
+    },
+    {
+      "id": 39,
+      "name": "Output 40",
+    },
+    {
+      "id": 40,
+      "name": "Output 41",
+    },
+    {
+      "id": 41,
+      "name": "Output 42",
+    },
+    {
+      "id": 42,
+      "name": "Output 43",
+    },
+    {
+      "id": 43,
+      "name": "Output 44",
+    },
+    {
+      "id": 44,
+      "name": "Output 45",
+    },
+    {
+      "id": 45,
+      "name": "Output 46",
+    },
+    {
+      "id": 46,
+      "name": "Output 47",
+    },
+    {
+      "id": 47,
+      "name": "Output 48",
+    },
+    {
+      "id": 48,
+      "name": "Output 49",
+    },
+    {
+      "id": 49,
+      "name": "Output 50",
+    },
+    {
+      "id": 50,
+      "name": "Output 51",
+    },
+    {
+      "id": 51,
+      "name": "Output 52",
+    },
+    {
+      "id": 52,
+      "name": "Output 53",
+    },
+    {
+      "id": 53,
+      "name": "Output 54",
+    },
+    {
+      "id": 54,
+      "name": "Output 55",
+    },
+    {
+      "id": 55,
+      "name": "Output 56",
+    },
+    {
+      "id": 56,
+      "name": "Output 57",
+    },
+    {
+      "id": 57,
+      "name": "Output 58",
+    },
+    {
+      "id": 58,
+      "name": "Output 59",
+    },
+    {
+      "id": 59,
+      "name": "Output 60",
+    },
+    {
+      "id": 60,
+      "name": "Output 61",
+    },
+    {
+      "id": 61,
+      "name": "Output 62",
+    },
+    {
+      "id": 62,
+      "name": "Output 63",
+    },
+    {
+      "id": 63,
+      "name": "Output 64",
+    },
+  ],
+  "recordISO": false,
+  "recording": false,
+  "streaming": false,
+  "superSourceBoxBorder": true,
+}
+`;
+
 exports[`Check 4 ME Broadcast 4K (7) 1`] = `
 {
   "DSKs": 2,
@@ -14795,7 +19239,7 @@ exports[`Check Constellation 8K (8K Mode) (12) 1`] = `
             7,
           ],
           "inputId": 1,
-          "sourceName": "Input 1 1/2",
+          "sourceName": "Input 1",
         },
         {
           "channelPairs": [
@@ -14805,7 +19249,7 @@ exports[`Check Constellation 8K (8K Mode) (12) 1`] = `
             7,
           ],
           "inputId": 2,
-          "sourceName": "Input 2 1/2",
+          "sourceName": "Input 2",
         },
         {
           "channelPairs": [
@@ -14815,7 +19259,7 @@ exports[`Check Constellation 8K (8K Mode) (12) 1`] = `
             7,
           ],
           "inputId": 3,
-          "sourceName": "Input 3 1/2",
+          "sourceName": "Input 3",
         },
         {
           "channelPairs": [
@@ -14825,7 +19269,7 @@ exports[`Check Constellation 8K (8K Mode) (12) 1`] = `
             7,
           ],
           "inputId": 4,
-          "sourceName": "Input 4 1/2",
+          "sourceName": "Input 4",
         },
         {
           "channelPairs": [
@@ -14835,7 +19279,7 @@ exports[`Check Constellation 8K (8K Mode) (12) 1`] = `
             7,
           ],
           "inputId": 5,
-          "sourceName": "Input 5 1/2",
+          "sourceName": "Input 5",
         },
         {
           "channelPairs": [
@@ -14845,7 +19289,7 @@ exports[`Check Constellation 8K (8K Mode) (12) 1`] = `
             7,
           ],
           "inputId": 6,
-          "sourceName": "Input 6 1/2",
+          "sourceName": "Input 6",
         },
         {
           "channelPairs": [
@@ -14855,7 +19299,7 @@ exports[`Check Constellation 8K (8K Mode) (12) 1`] = `
             7,
           ],
           "inputId": 7,
-          "sourceName": "Input 7 1/2",
+          "sourceName": "Input 7",
         },
         {
           "channelPairs": [
@@ -14865,7 +19309,7 @@ exports[`Check Constellation 8K (8K Mode) (12) 1`] = `
             7,
           ],
           "inputId": 8,
-          "sourceName": "Input 8 1/2",
+          "sourceName": "Input 8",
         },
         {
           "channelPairs": [
@@ -14875,7 +19319,7 @@ exports[`Check Constellation 8K (8K Mode) (12) 1`] = `
             7,
           ],
           "inputId": 9,
-          "sourceName": "Input 9 1/2",
+          "sourceName": "Input 9",
         },
         {
           "channelPairs": [
@@ -14885,7 +19329,7 @@ exports[`Check Constellation 8K (8K Mode) (12) 1`] = `
             7,
           ],
           "inputId": 10,
-          "sourceName": "Input 10 1/2",
+          "sourceName": "Input 10",
         },
         {
           "channelPairs": [
@@ -16234,7 +20678,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 1,
-          "sourceName": "Input 1 1/2",
+          "sourceName": "Input 1",
         },
         {
           "channelPairs": [
@@ -16244,7 +20688,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 2,
-          "sourceName": "Input 2 1/2",
+          "sourceName": "Input 2",
         },
         {
           "channelPairs": [
@@ -16254,7 +20698,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 3,
-          "sourceName": "Input 3 1/2",
+          "sourceName": "Input 3",
         },
         {
           "channelPairs": [
@@ -16264,7 +20708,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 4,
-          "sourceName": "Input 4 1/2",
+          "sourceName": "Input 4",
         },
         {
           "channelPairs": [
@@ -16274,7 +20718,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 5,
-          "sourceName": "Input 5 1/2",
+          "sourceName": "Input 5",
         },
         {
           "channelPairs": [
@@ -16284,7 +20728,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 6,
-          "sourceName": "Input 6 1/2",
+          "sourceName": "Input 6",
         },
         {
           "channelPairs": [
@@ -16294,7 +20738,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 7,
-          "sourceName": "Input 7 1/2",
+          "sourceName": "Input 7",
         },
         {
           "channelPairs": [
@@ -16304,7 +20748,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 8,
-          "sourceName": "Input 8 1/2",
+          "sourceName": "Input 8",
         },
         {
           "channelPairs": [
@@ -16314,7 +20758,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 9,
-          "sourceName": "Input 9 1/2",
+          "sourceName": "Input 9",
         },
         {
           "channelPairs": [
@@ -16324,7 +20768,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 10,
-          "sourceName": "Input 10 1/2",
+          "sourceName": "Input 10",
         },
         {
           "channelPairs": [
@@ -16334,7 +20778,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 11,
-          "sourceName": "Input 11 1/2",
+          "sourceName": "Input 11",
         },
         {
           "channelPairs": [
@@ -16344,7 +20788,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 12,
-          "sourceName": "Input 12 1/2",
+          "sourceName": "Input 12",
         },
         {
           "channelPairs": [
@@ -16354,7 +20798,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 13,
-          "sourceName": "Input 13 1/2",
+          "sourceName": "Input 13",
         },
         {
           "channelPairs": [
@@ -16364,7 +20808,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 14,
-          "sourceName": "Input 14 1/2",
+          "sourceName": "Input 14",
         },
         {
           "channelPairs": [
@@ -16374,7 +20818,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 15,
-          "sourceName": "Input 15 1/2",
+          "sourceName": "Input 15",
         },
         {
           "channelPairs": [
@@ -16384,7 +20828,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 16,
-          "sourceName": "Input 16 1/2",
+          "sourceName": "Input 16",
         },
         {
           "channelPairs": [
@@ -16394,7 +20838,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 17,
-          "sourceName": "Input 17 1/2",
+          "sourceName": "Input 17",
         },
         {
           "channelPairs": [
@@ -16404,7 +20848,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 18,
-          "sourceName": "Input 18 1/2",
+          "sourceName": "Input 18",
         },
         {
           "channelPairs": [
@@ -16414,7 +20858,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 19,
-          "sourceName": "Input 19 1/2",
+          "sourceName": "Input 19",
         },
         {
           "channelPairs": [
@@ -16424,7 +20868,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 20,
-          "sourceName": "Input 20 1/2",
+          "sourceName": "Input 20",
         },
         {
           "channelPairs": [
@@ -16434,7 +20878,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 21,
-          "sourceName": "Input 21 1/2",
+          "sourceName": "Input 21",
         },
         {
           "channelPairs": [
@@ -16444,7 +20888,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 22,
-          "sourceName": "Input 22 1/2",
+          "sourceName": "Input 22",
         },
         {
           "channelPairs": [
@@ -16454,7 +20898,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 23,
-          "sourceName": "Input 23 1/2",
+          "sourceName": "Input 23",
         },
         {
           "channelPairs": [
@@ -16464,7 +20908,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 24,
-          "sourceName": "Input 24 1/2",
+          "sourceName": "Input 24",
         },
         {
           "channelPairs": [
@@ -16474,7 +20918,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 25,
-          "sourceName": "Input 25 1/2",
+          "sourceName": "Input 25",
         },
         {
           "channelPairs": [
@@ -16484,7 +20928,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 26,
-          "sourceName": "Input 26 1/2",
+          "sourceName": "Input 26",
         },
         {
           "channelPairs": [
@@ -16494,7 +20938,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 27,
-          "sourceName": "Input 27 1/2",
+          "sourceName": "Input 27",
         },
         {
           "channelPairs": [
@@ -16504,7 +20948,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 28,
-          "sourceName": "Input 28 1/2",
+          "sourceName": "Input 28",
         },
         {
           "channelPairs": [
@@ -16514,7 +20958,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 29,
-          "sourceName": "Input 29 1/2",
+          "sourceName": "Input 29",
         },
         {
           "channelPairs": [
@@ -16524,7 +20968,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 30,
-          "sourceName": "Input 30 1/2",
+          "sourceName": "Input 30",
         },
         {
           "channelPairs": [
@@ -16534,7 +20978,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 31,
-          "sourceName": "Input 31 1/2",
+          "sourceName": "Input 31",
         },
         {
           "channelPairs": [
@@ -16544,7 +20988,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 32,
-          "sourceName": "Input 32 1/2",
+          "sourceName": "Input 32",
         },
         {
           "channelPairs": [
@@ -16554,7 +20998,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 33,
-          "sourceName": "Input 33 1/2",
+          "sourceName": "Input 33",
         },
         {
           "channelPairs": [
@@ -16564,7 +21008,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 34,
-          "sourceName": "Input 34 1/2",
+          "sourceName": "Input 34",
         },
         {
           "channelPairs": [
@@ -16574,7 +21018,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 35,
-          "sourceName": "Input 35 1/2",
+          "sourceName": "Input 35",
         },
         {
           "channelPairs": [
@@ -16584,7 +21028,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 36,
-          "sourceName": "Input 36 1/2",
+          "sourceName": "Input 36",
         },
         {
           "channelPairs": [
@@ -16594,7 +21038,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 37,
-          "sourceName": "Input 37 1/2",
+          "sourceName": "Input 37",
         },
         {
           "channelPairs": [
@@ -16604,7 +21048,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 38,
-          "sourceName": "Input 38 1/2",
+          "sourceName": "Input 38",
         },
         {
           "channelPairs": [
@@ -16614,7 +21058,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 39,
-          "sourceName": "Input 39 1/2",
+          "sourceName": "Input 39",
         },
         {
           "channelPairs": [
@@ -16624,7 +21068,7 @@ exports[`Check Constellation 8K (HD/4K Mode) (11) 1`] = `
             7,
           ],
           "inputId": 40,
-          "sourceName": "Input 40 1/2",
+          "sourceName": "Input 40",
         },
         {
           "channelPairs": [
@@ -18914,7 +23358,7 @@ exports[`Check Mini Extreme ISO G2 (33) 1`] = `
             1,
           ],
           "inputId": 1,
-          "sourceName": "Input 1 1/2",
+          "sourceName": "Input 1",
         },
         {
           "channelPairs": [
@@ -18922,7 +23366,7 @@ exports[`Check Mini Extreme ISO G2 (33) 1`] = `
             1,
           ],
           "inputId": 2,
-          "sourceName": "Input 2 1/2",
+          "sourceName": "Input 2",
         },
         {
           "channelPairs": [
@@ -18930,7 +23374,7 @@ exports[`Check Mini Extreme ISO G2 (33) 1`] = `
             1,
           ],
           "inputId": 3,
-          "sourceName": "Input 3 1/2",
+          "sourceName": "Input 3",
         },
         {
           "channelPairs": [
@@ -18938,7 +23382,7 @@ exports[`Check Mini Extreme ISO G2 (33) 1`] = `
             1,
           ],
           "inputId": 4,
-          "sourceName": "Input 4 1/2",
+          "sourceName": "Input 4",
         },
         {
           "channelPairs": [
@@ -18946,7 +23390,7 @@ exports[`Check Mini Extreme ISO G2 (33) 1`] = `
             1,
           ],
           "inputId": 5,
-          "sourceName": "Input 5 1/2",
+          "sourceName": "Input 5",
         },
         {
           "channelPairs": [
@@ -18954,7 +23398,7 @@ exports[`Check Mini Extreme ISO G2 (33) 1`] = `
             1,
           ],
           "inputId": 6,
-          "sourceName": "Input 6 1/2",
+          "sourceName": "Input 6",
         },
         {
           "channelPairs": [
@@ -18962,7 +23406,7 @@ exports[`Check Mini Extreme ISO G2 (33) 1`] = `
             1,
           ],
           "inputId": 7,
-          "sourceName": "Input 7 1/2",
+          "sourceName": "Input 7",
         },
         {
           "channelPairs": [
@@ -18970,7 +23414,7 @@ exports[`Check Mini Extreme ISO G2 (33) 1`] = `
             1,
           ],
           "inputId": 8,
-          "sourceName": "Input 8 1/2",
+          "sourceName": "Input 8",
         },
         {
           "channelPairs": [
@@ -22056,7 +26500,7 @@ exports[`Check Television Studio 4K8 (32) 1`] = `
             7,
           ],
           "inputId": 1,
-          "sourceName": "Input 1 1/2",
+          "sourceName": "Input 1",
         },
         {
           "channelPairs": [
@@ -22066,7 +26510,7 @@ exports[`Check Television Studio 4K8 (32) 1`] = `
             7,
           ],
           "inputId": 2,
-          "sourceName": "Input 2 1/2",
+          "sourceName": "Input 2",
         },
         {
           "channelPairs": [
@@ -22076,7 +26520,7 @@ exports[`Check Television Studio 4K8 (32) 1`] = `
             7,
           ],
           "inputId": 3,
-          "sourceName": "Input 3 1/2",
+          "sourceName": "Input 3",
         },
         {
           "channelPairs": [
@@ -22086,7 +26530,7 @@ exports[`Check Television Studio 4K8 (32) 1`] = `
             7,
           ],
           "inputId": 4,
-          "sourceName": "Input 4 1/2",
+          "sourceName": "Input 4",
         },
         {
           "channelPairs": [
@@ -22096,7 +26540,7 @@ exports[`Check Television Studio 4K8 (32) 1`] = `
             7,
           ],
           "inputId": 5,
-          "sourceName": "Input 5 1/2",
+          "sourceName": "Input 5",
         },
         {
           "channelPairs": [
@@ -22106,7 +26550,7 @@ exports[`Check Television Studio 4K8 (32) 1`] = `
             7,
           ],
           "inputId": 6,
-          "sourceName": "Input 6 1/2",
+          "sourceName": "Input 6",
         },
         {
           "channelPairs": [
@@ -22116,7 +26560,7 @@ exports[`Check Television Studio 4K8 (32) 1`] = `
             7,
           ],
           "inputId": 7,
-          "sourceName": "Input 7 1/2",
+          "sourceName": "Input 7",
         },
         {
           "channelPairs": [
@@ -22126,7 +26570,7 @@ exports[`Check Television Studio 4K8 (32) 1`] = `
             7,
           ],
           "inputId": 8,
-          "sourceName": "Input 8 1/2",
+          "sourceName": "Input 8",
         },
         {
           "channelPairs": [
@@ -23098,7 +27542,7 @@ exports[`Check Television Studio HD8 (26) 1`] = `
             7,
           ],
           "inputId": 1,
-          "sourceName": "Input 1 1/2",
+          "sourceName": "Input 1",
         },
         {
           "channelPairs": [
@@ -23108,7 +27552,7 @@ exports[`Check Television Studio HD8 (26) 1`] = `
             7,
           ],
           "inputId": 2,
-          "sourceName": "Input 2 1/2",
+          "sourceName": "Input 2",
         },
         {
           "channelPairs": [
@@ -23118,7 +27562,7 @@ exports[`Check Television Studio HD8 (26) 1`] = `
             7,
           ],
           "inputId": 3,
-          "sourceName": "Input 3 1/2",
+          "sourceName": "Input 3",
         },
         {
           "channelPairs": [
@@ -23128,7 +27572,7 @@ exports[`Check Television Studio HD8 (26) 1`] = `
             7,
           ],
           "inputId": 4,
-          "sourceName": "Input 4 1/2",
+          "sourceName": "Input 4",
         },
         {
           "channelPairs": [
@@ -23138,7 +27582,7 @@ exports[`Check Television Studio HD8 (26) 1`] = `
             7,
           ],
           "inputId": 5,
-          "sourceName": "Input 5 1/2",
+          "sourceName": "Input 5",
         },
         {
           "channelPairs": [
@@ -23148,7 +27592,7 @@ exports[`Check Television Studio HD8 (26) 1`] = `
             7,
           ],
           "inputId": 6,
-          "sourceName": "Input 6 1/2",
+          "sourceName": "Input 6",
         },
         {
           "channelPairs": [
@@ -23158,7 +27602,7 @@ exports[`Check Television Studio HD8 (26) 1`] = `
             7,
           ],
           "inputId": 7,
-          "sourceName": "Input 7 1/2",
+          "sourceName": "Input 7",
         },
         {
           "channelPairs": [
@@ -23168,7 +27612,7 @@ exports[`Check Television Studio HD8 (26) 1`] = `
             7,
           ],
           "inputId": 8,
-          "sourceName": "Input 8 1/2",
+          "sourceName": "Input 8",
         },
         {
           "channelPairs": [
@@ -24012,7 +28456,7 @@ exports[`Check Television Studio HD8 ISO (27) 1`] = `
             7,
           ],
           "inputId": 1,
-          "sourceName": "Input 1 1/2",
+          "sourceName": "Input 1",
         },
         {
           "channelPairs": [
@@ -24022,7 +28466,7 @@ exports[`Check Television Studio HD8 ISO (27) 1`] = `
             7,
           ],
           "inputId": 2,
-          "sourceName": "Input 2 1/2",
+          "sourceName": "Input 2",
         },
         {
           "channelPairs": [
@@ -24032,7 +28476,7 @@ exports[`Check Television Studio HD8 ISO (27) 1`] = `
             7,
           ],
           "inputId": 3,
-          "sourceName": "Input 3 1/2",
+          "sourceName": "Input 3",
         },
         {
           "channelPairs": [
@@ -24042,7 +28486,7 @@ exports[`Check Television Studio HD8 ISO (27) 1`] = `
             7,
           ],
           "inputId": 4,
-          "sourceName": "Input 4 1/2",
+          "sourceName": "Input 4",
         },
         {
           "channelPairs": [
@@ -24052,7 +28496,7 @@ exports[`Check Television Studio HD8 ISO (27) 1`] = `
             7,
           ],
           "inputId": 5,
-          "sourceName": "Input 5 1/2",
+          "sourceName": "Input 5",
         },
         {
           "channelPairs": [
@@ -24062,7 +28506,7 @@ exports[`Check Television Studio HD8 ISO (27) 1`] = `
             7,
           ],
           "inputId": 6,
-          "sourceName": "Input 6 1/2",
+          "sourceName": "Input 6",
         },
         {
           "channelPairs": [
@@ -24072,7 +28516,7 @@ exports[`Check Television Studio HD8 ISO (27) 1`] = `
             7,
           ],
           "inputId": 7,
-          "sourceName": "Input 7 1/2",
+          "sourceName": "Input 7",
         },
         {
           "channelPairs": [
@@ -24082,7 +28526,7 @@ exports[`Check Television Studio HD8 ISO (27) 1`] = `
             7,
           ],
           "inputId": 8,
-          "sourceName": "Input 8 1/2",
+          "sourceName": "Input 8",
         },
         {
           "channelPairs": [

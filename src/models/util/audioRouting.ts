@@ -75,26 +75,37 @@ export const AUDIO_ROUTING_OUTPUT_PROGRAM: AudioRoutingOutputInfo = {
 	outputName: 'Program',
 	channelPairs: ALL_CHANNEL_PAIRS,
 }
+export const AUDIO_ROUTING_OUTPUT_HEADPHONES: AudioRoutingOutputInfo = {
+	outputId: 6001,
+	outputName: 'Headphones',
+	channelPairs: [Enums.AudioChannelPair.Channel1_2],
+}
 export const AUDIO_ROUTING_OUTPUT_RETURN: AudioRoutingOutputInfo = {
 	outputId: 5001,
 	outputName: 'Return',
 	channelPairs: ALL_CHANNEL_PAIRS,
 }
 
-export function generateInputRoutingSources(inputCount: number, includeComms: boolean): AudioRoutingSourceInfo[] {
+export function generateInputRoutingSources(
+	inputCount: number,
+	includeComms: boolean,
+	allChannelPairs = false,
+): AudioRoutingSourceInfo[] {
 	const sources: Array<AudioRoutingSourceInfo> = []
 	for (let i = 1; i <= inputCount; i++) {
 		sources.push({
 			inputId: i,
-			sourceName: `Input ${i} 1/2`,
-			channelPairs: includeComms
-				? [
-						Enums.AudioChannelPair.Channel1_2,
-						Enums.AudioChannelPair.Channel3_4,
-						Enums.AudioChannelPair.Channel13_14,
-						Enums.AudioChannelPair.Channel15_16,
-					]
-				: [Enums.AudioChannelPair.Channel1_2, Enums.AudioChannelPair.Channel3_4],
+			sourceName: `Input ${i}`,
+			channelPairs: allChannelPairs
+				? ALL_CHANNEL_PAIRS
+				: includeComms
+					? [
+							Enums.AudioChannelPair.Channel1_2,
+							Enums.AudioChannelPair.Channel3_4,
+							Enums.AudioChannelPair.Channel13_14,
+							Enums.AudioChannelPair.Channel15_16,
+						]
+					: [Enums.AudioChannelPair.Channel1_2, Enums.AudioChannelPair.Channel3_4],
 		})
 	}
 	return sources
@@ -168,6 +179,18 @@ export function generateTalkbackRoutingSources(hasExternal: boolean, hasGeneric:
 	return sources
 }
 
+export function generateUsbRoutingSources(inputCount: number): AudioRoutingSourceInfo[] {
+	const sources: Array<AudioRoutingSourceInfo> = []
+	for (let i = 1; i <= inputCount; i++) {
+		sources.push({
+			inputId: 4000 + i,
+			sourceName: `USB ${i}`,
+			channelPairs: [Enums.AudioChannelPair.Channel1_2],
+		})
+	}
+	return sources
+}
+
 export function generateMixMinusRoutingSources(inputCount: number): AudioRoutingSourceInfo[] {
 	const sources: Array<AudioRoutingSourceInfo> = []
 	for (let i = 1; i <= inputCount; i++) {
@@ -217,4 +240,16 @@ export function generateAuxRoutingOutputs(auxCount: number, stereoOnly = false):
 		})
 	}
 	return sources
+}
+
+export function generateUsbRoutingOutputs(pairCount: number): AudioRoutingOutputInfo[] {
+	const outputs: Array<AudioRoutingOutputInfo> = []
+	for (let i = 1; i <= pairCount; i++) {
+		outputs.push({
+			outputId: 7000 + i,
+			outputName: `USB Audio ${i * 2 - 1}/${i * 2}`,
+			channelPairs: [Enums.AudioChannelPair.Channel1_2],
+		})
+	}
+	return outputs
 }

@@ -201,16 +201,17 @@ export class VideoInputGenerator {
 		return this
 	}
 
-	addMultiviewers(count: number): VideoInputGenerator {
+	addMultiviewers(count: number, extraSourceAvailability: Enums.SourceAvailability = 0): VideoInputGenerator {
 		return this.addInputs(
 			9001,
 			count,
 			Enums.InternalPortType.MultiViewer,
-			this.#defaultSourceAvailability &
+			(this.#defaultSourceAvailability &
 				(Enums.SourceAvailability.Auxiliary |
 					Enums.SourceAvailability.Auxiliary1 |
 					Enums.SourceAvailability.Auxiliary2 |
-					Enums.SourceAvailability.WebcamOut),
+					Enums.SourceAvailability.WebcamOut)) |
+				extraSourceAvailability,
 			Enums.MeAvailability.None,
 		)
 	}

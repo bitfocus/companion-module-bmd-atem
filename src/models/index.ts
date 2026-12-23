@@ -44,6 +44,7 @@ import { ModelSpecTVS4K8 } from './tvs4k8.js'
 import type { FairlightAudioRouting } from 'atem-connection/dist/state/fairlight.js'
 import { ModelSpecConstellation4K4MEPlus } from './constellation4K4MePlus.js'
 import { ModelSpecMiniExtremeISOG2 } from './miniextremeisog2.js'
+import { ModelSpecConstellationIP4MEPlus } from './constellationIp4MePlus.js'
 
 export * from './types.js'
 
@@ -80,6 +81,7 @@ export const ALL_MODELS: ModelSpec[] = [
 	ModelSpecConstellation4K4ME,
 	ModelSpecConstellation4K4MEPlus,
 	ModelSpecTVS4K8,
+	ModelSpecConstellationIP4MEPlus,
 ]
 
 export const ALL_MODEL_CHOICES: DropdownChoice[] = ALL_MODELS.map(({ id, label }) => ({ id, label }))
@@ -111,6 +113,7 @@ export function GetParsedModelSpec({
 	audio,
 	fairlight,
 	displayClock,
+	video,
 }: AtemState): ModelSpec {
 	const defaults = GetAutoDetectModel()
 	const simpleInputs = compact(Object.values(inputs)).map((inp) => ({
@@ -135,6 +138,7 @@ export function GetParsedModelSpec({
 			settings.multiViewers?.[0]?.windows?.[0]?.overlayProperties !== undefined,
 		DVEs: info.capabilities?.DVEs ?? defaults.DVEs,
 		SSrc: info.capabilities?.superSources ?? defaults.SSrc,
+		superSourceBoxBorder: video.superSources.some((ssrc) => ssrc?.boxes.some((box) => box?.border !== undefined)),
 		macros: info.macroPool?.macroCount ?? defaults.macros,
 		displayClock: displayClock ? 1 : 0,
 		media: {
