@@ -12,6 +12,7 @@ import type { JsonValue } from '@companion-module/base'
 import type { AtemCameraControlStateBuilder } from '@atem-connection/camera-control'
 import { MediaPoolPreviewCache } from './mediaPoolPreviews.js'
 import type { AtemAudioLevels } from './audioLevels.js'
+import type { StillUploader } from './stillUpload.js'
 
 export type TallyBySource = Commands.TallyBySourceCommand['properties']
 
@@ -25,6 +26,8 @@ export interface StateWrapper {
 	readonly mediaPoolCache: MediaPoolPreviewCache
 
 	readonly audioLevels: AtemAudioLevels
+
+	readonly stillUploader: StillUploader
 }
 
 export type TallyCache = Map<

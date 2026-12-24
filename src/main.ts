@@ -7,6 +7,7 @@ import { GetPresetsList } from './presets/index.js'
 import { GetCompositeElementsList } from './compositeElements/index.js'
 import { type StateWrapper } from './state.js'
 import { MediaPoolPreviewCache } from './mediaPoolPreviews.js'
+import { StillUploader } from './stillUpload.js'
 import { AtemAudioLevels } from './audioLevels.js'
 import { MODEL_AUTO_DETECT } from './models/types.js'
 import {
@@ -99,6 +100,8 @@ export default class AtemInstance extends InstanceBase<AtemSchema> {
 				},
 				(ids) => this.checkFeedbacksById(...ids),
 			),
+
+			stillUploader: new StillUploader(),
 		}
 		this.atemTransitions = new AtemTransitions(this.config)
 
@@ -145,6 +148,7 @@ export default class AtemInstance extends InstanceBase<AtemSchema> {
 		// Force clear the cached state
 		this.wrappedState.state = AtemStateUtil.Create()
 		this.wrappedState.atemCameraState.reset(0)
+		this.wrappedState.stillUploader.reset()
 
 		this.model = GetModelSpec(this.getBestModelId() || MODEL_AUTO_DETECT) || GetAutoDetectModel()
 		this.log('debug', 'ATEM changed model: ' + this.model.id)
@@ -189,6 +193,7 @@ export default class AtemInstance extends InstanceBase<AtemSchema> {
 
 		this.atemTransitions.stopAll()
 		this.wrappedState.audioLevels.destroy()
+		this.wrappedState.stillUploader.reset()
 
 		if (this.atem) {
 			this.atem.disconnect().catch(() => null)
@@ -706,6 +711,7 @@ export default class AtemInstance extends InstanceBase<AtemSchema> {
 			}
 			this.log('info', 'Lost connection')
 			this.wrappedState.audioLevels.clearCache()
+			this.wrappedState.stillUploader.reset()
 
 			if (this.durationInterval) {
 				clearInterval(this.durationInterval)

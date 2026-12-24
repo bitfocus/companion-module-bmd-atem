@@ -51,6 +51,8 @@ export interface SourceDefinition {
 export class MediaPoolPreviewCache {
 	readonly #cache = new Map<string, MediaPoolPreviewCacheEntry>()
 	readonly #subscriptions = new Map<string, SubscriptionsEntry>()
+	/** Images of stills uploaded by us, waiting for the ATEM to report them as loaded */
+	readonly #seededStills = new Map<number, { hash: string; image: ComputedImage }>()
 
 	readonly #fetchStillFrame: FetchStillFrameFunction
 	readonly #invalidateFeedbacks: (feedbacks: string[]) => void
@@ -94,6 +96,12 @@ export class MediaPoolPreviewCache {
 	public checkUpdatedState(state: AtemState): void {
 		this.#latestState = state.media
 
+		// Move any seeded stills which have now landed into the cache
+		for (const slot of this.#seededStills.keys()) {
+			const frameState = this.#latestState.stillPool[slot]
+			if (frameState?.isUsed) this.#tryApplySeededStill({ isClip: false, slot, frameIndex: 0 }, frameState)
+		}
+
 		// Ensure current subscriptions have up to date images
 		for (const subs of this.#subscriptions.values()) {
 			if (subs.subs.size > 0) this.ensureLoaded(subs.source, true)
@@ -110,6 +118,25 @@ export class MediaPoolPreviewCache {
 				this.#cache.delete(cacheEntryId)
 			}
 		}
+	}
+
+	/**
+	 * Provide the image for a still which is being uploaded, so that it does not need downloading from the ATEM.
+	 * This is used once the ATEM reports the still slot as containing an image with the matching hash
+	 */
+	public seedStill(slot: number, hash: string, image: ComputedImage): void {
+		this.#seededStills.set(slot, { hash, image })
+
+		// In case the state already reflects the change
+		const frameState = this.#latestState.stillPool[slot]
+		if (frameState?.isUsed) this.#tryApplySeededStill({ isClip: false, slot, frameIndex: 0 }, frameState)
+	}
+
+	/**
+	 * Discard a seeded still image, if it is still pending
+	 */
+	public clearSeededStill(slot: number, hash: string): void {
+		if (this.#seededStills.get(slot)?.hash === hash) this.#seededStills.delete(slot)
 	}
 
 	public isSlotOccupied(source: SourceDefinition): boolean {
@@ -243,6 +270,10 @@ export class MediaPoolPreviewCache {
 		cacheEntry: MediaPoolPreviewCacheEntry | undefined,
 		frameState: MediaState.StillFrame,
 	): void {
+		const cacheEntryId = this.#getCacheEntryId(source)
+
+		if (this.#tryApplySeededStill(source, frameState)) return
+
 		if (cacheEntry && cacheEntry.isLoading) return // Image is already being loaded, need to wait for that to complete
 
 		// Update the cache
@@ -258,7 +289,6 @@ export class MediaPoolPreviewCache {
 			rawImage: undefined,
 			scaledImages: new Map(),
 		}
-		const cacheEntryId = this.#getCacheEntryId(source)
 		this.#cache.set(cacheEntryId, cacheEntry)
 
 		// load the image
@@ -296,6 +326,42 @@ export class MediaPoolPreviewCache {
 					this.#invalidateFeedbacks(Array.from(allSubsForImage.subs.keys()))
 				}
 			})
+	}
+
+	/**
+	 * If we have a seeded image matching the frame, put it into the cache
+	 * @returns Whether the seed was applied
+	 */
+	#tryApplySeededStill(source: SourceDefinition, frameState: MediaState.StillFrame): boolean {
+		if (source.isClip) return false
+
+		const seeded = this.#seededStills.get(source.slot)
+		if (!seeded || seeded.hash !== frameState.hash) return false
+
+		// We already have this image, from uploading it
+		this.#seededStills.delete(source.slot)
+
+		// Note: this replaces any load in progress, which will be ignored once it completes
+		const cacheEntryId = this.#getCacheEntryId(source)
+		this.#cache.set(cacheEntryId, {
+			source,
+
+			loadedHash: frameState.hash,
+			loadedFilename: frameState.fileName,
+
+			isLoading: false,
+			isStale: false,
+
+			rawImage: seeded.image,
+			scaledImages: new Map(),
+		})
+
+		const allSubsForImage = this.#subscriptions.get(cacheEntryId)
+		if (allSubsForImage && allSubsForImage.subs.size > 0) {
+			this.#invalidateFeedbacks(Array.from(allSubsForImage.subs.keys()))
+		}
+
+		return true
 	}
 
 	#getFrameAtemState(source: SourceDefinition): MediaState.StillFrame | undefined {

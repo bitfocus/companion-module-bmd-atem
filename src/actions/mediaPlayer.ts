@@ -11,6 +11,7 @@ import {
 	parseMediaPoolSource,
 } from '../options/mediaPool.js'
 import { CHOICES_ON_OFF_TOGGLE, type TrueFalseToggle, resolveTrueFalseToggle } from '../options/common.js'
+import type { StillFillMode } from '../stillUpload.js'
 
 export type AtemMediaPlayerActions = {
 	['mediaPlayerSource']: {
@@ -31,6 +32,16 @@ export type AtemMediaPlayerActions = {
 		options: {
 			source: number
 			defaultClip: boolean // unused
+		}
+	}
+	['mediaUploadStill']: {
+		options: {
+			source: number
+			defaultClip: boolean // unused
+			image: string
+			name: string
+			fillMode: StillFillMode
+			force: boolean
 		}
 	}
 	['mediaPlayerLoop']: {
@@ -63,6 +74,7 @@ export function createMediaPlayerActions(
 			['mediaPlayerCycle']: undefined,
 			['mediaCaptureStill']: undefined,
 			['mediaDeleteStill']: undefined,
+			['mediaUploadStill']: undefined,
 			['mediaPlayerLoop']: undefined,
 			['mediaPlayerPlaying']: undefined,
 			['mediaPlayerAtBeginning']: undefined,
@@ -168,6 +180,66 @@ export function createMediaPlayerActions(
 				if (source.isClip) return // Unsupported by this action for now
 
 				await atem?.clearMediaPoolStill(source.slot)
+			},
+		},
+		['mediaUploadStill']: {
+			name: 'Media pool: Upload still',
+			description: 'Upload an image to a still slot in the media pool. The upload can take several seconds',
+			options: convertOptionsFields({
+				...AtemMediaPlayerSourcePickers(model, state.state, false),
+				image: {
+					id: 'image',
+					type: 'textinput',
+					label: 'Image',
+					description:
+						'A data url of a PNG or JPEG image (data:image/png;base64,...). Use a variable or expression referencing an image, rather than pasting the image here',
+					default: '',
+					useVariables: true,
+				},
+				name: {
+					id: 'name',
+					type: 'textinput',
+					label: 'Name',
+					description: 'The name to give the still in the media pool',
+					default: '',
+					useVariables: true,
+				},
+				fillMode: {
+					id: 'fillMode',
+					type: 'dropdown',
+					label: 'Scaling',
+					description: 'How to scale the image when it does not match the resolution of the switcher',
+					default: 'fit',
+					choices: [
+						{ id: 'fit', label: 'Fit (letterbox with transparency)' },
+						{ id: 'fill', label: 'Fill (crop to fill the frame)' },
+						{ id: 'stretch', label: 'Stretch' },
+					],
+					disableAutoExpression: true,
+				},
+				force: {
+					id: 'force',
+					type: 'checkbox',
+					label: 'Force upload',
+					description: 'Upload even if this image was already uploaded to the slot, and is unchanged',
+					default: false,
+					disableAutoExpression: true,
+				},
+			}),
+			callback: async ({ options }) => {
+				const source = parseMediaPoolSource(model, state.state, options.source, false)
+				if (!source || source.isClip) return
+
+				const dataUrl = String(options.image ?? '').trim()
+				if (!dataUrl) throw new Error('No image provided')
+
+				await state.stillUploader.upload(atem, state, {
+					slot: source.slot,
+					dataUrl,
+					name: String(options.name ?? '').trim() || `Still ${source.slot + 1}`,
+					fillMode: options.fillMode,
+					force: !!options.force,
+				})
 			},
 		},
 		['mediaPlayerLoop']: {

@@ -36,10 +36,19 @@ Devices must be controlled over a network, USB control is NOT supported.
 - Offset SuperSource geometry properties
 - Change media player source
 - Cycle media player source
+- Upload still to media pool
 - Mini-pro recording control
 - Mini-pro streaming control
 - Classic audio inputs control
 - Fairlight audio inputs control
+
+## Uploading stills
+
+The **Media pool: Upload still** action uploads an image to a still slot. The image must be a PNG or JPEG data url (`data:image/png;base64,...`), and is best provided with a variable or expression referencing an image, rather than pasting it into the action.
+
+The image is scaled to match the resolution of the switcher. Uploading can take several seconds, depending on the resolution and network.
+
+If the same image has already been uploaded to the slot, and the slot has not been changed since, the upload is skipped. Enable **Force upload** to upload it anyway.
 
 ## Common issues
 
