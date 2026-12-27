@@ -39,6 +39,7 @@ import { createCameraControlDisplayActions, type AtemCameraControlDisplayActions
 import { createCameraControlVideoActions, type AtemCameraControlVideoActions } from './cameraControl/video.js'
 import { createCameraControlColorActions, type AtemCameraControlColorActions } from './cameraControl/color.js'
 import { createTimecodeActions, type AtemTimecodeActions } from './timecode.js'
+import { createColorGeneratorActions, type AtemColorGeneratorActions } from './colorGenerator.js'
 import { createCameraControlMediaActions } from './cameraControl/media.js'
 
 export type ActionTypes = AtemProgramPreviewActions &
@@ -58,6 +59,7 @@ export type ActionTypes = AtemProgramPreviewActions &
 	AtemAuxOutputActions &
 	AtemMultiviewerActions &
 	AtemMediaPlayerActions &
+	AtemColorGeneratorActions &
 	AtemSettingsActions &
 	AtemInputPortActions &
 	AtemDisplayClockActions &
@@ -96,6 +98,7 @@ export function GetActionsList(
 		...createAuxOutputActions(atem, model, state),
 		...createMultiviewerActions(atem, model, state),
 		...createMediaPlayerActions(atem, model, state),
+		...createColorGeneratorActions(atem, model, state),
 		...createSettingsActions(atem, model, state),
 		...createInputPortActions(atem, model, state),
 

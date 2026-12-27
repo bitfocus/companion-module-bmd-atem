@@ -26,6 +26,7 @@ Devices must be controlled over a network, USB control is NOT supported.
 - Change transition rate
 - Set fade to black rate
 - Execute fade to/from black
+- Set Color 1 or Color 2 directly using a color picker or hue, saturation and luminance (no macro required).
 - Run MACRO
 - Continue MACRO
 - Stop MACROS
