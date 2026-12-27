@@ -5,6 +5,8 @@ import type { ModelSpec } from '../../models/index.js'
 import { getUSK, type StateWrapper } from '../../state.js'
 import type { UpstreamKeyerPatternSettings } from 'atem-connection/dist/state/video/upstreamKeyers.js'
 import { AtemMEPicker, resolveMixEffectIndex } from '../../options/mixEffect.js'
+import type { AtemTransitions, TransitionOptions } from '../../transitions.js'
+import { AtemTransitionAnimationOptions } from '../../options/fade.js'
 import {
 	AtemUSKPatternPropertiesPickers,
 	AtemUSKPicker,
@@ -26,13 +28,14 @@ export type AtemUpstreamKeyerPatternActions = {
 			positionX: number
 			positionY: number
 			invert: boolean
-		}
+		} & TransitionOptions
 	}
 }
 
 export function createUpstreamKeyerPatternActions(
 	atem: Atem | undefined,
 	model: ModelSpec,
+	transitions: AtemTransitions,
 	state: StateWrapper,
 ): CompanionActionDefinitions<AtemUpstreamKeyerPatternActions> {
 	if (!model.USKs || !model.DVEs) {
@@ -47,6 +50,7 @@ export function createUpstreamKeyerPatternActions(
 			options: convertOptionsFields({
 				mixeffect: AtemMEPicker(model),
 				key: AtemUSKPicker(model),
+				...AtemTransitionAnimationOptions(),
 				...AtemUSKPatternPropertiesPickers(),
 			}),
 			callback: async ({ options }) => {
@@ -81,7 +85,16 @@ export function createUpstreamKeyerPatternActions(
 
 				if (Object.keys(newProps).length === 0) return
 
-				await atem?.setUpstreamKeyerPatternSettings(newProps, mixEffectId, keyId)
+				await transitions.runForProperties(
+					`me.${mixEffectId}.keyer.${keyId}.patternSettings`,
+					async (props) => {
+						await atem?.setUpstreamKeyerPatternSettings(props, mixEffectId, keyId)
+					},
+					options,
+					['size', 'symmetry', 'softness', 'positionX', 'positionY'],
+					newProps,
+					getUSK(state.state, mixEffectId, keyId)?.patternSettings,
+				)
 			},
 			learn: async ({ options }) => {
 				const keyId = resolveUpstreamKeyerIndex(model, options.key)

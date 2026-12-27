@@ -8,6 +8,8 @@ import type {
 	UpstreamKeyerAdvancedChromaProperties,
 } from 'atem-connection/dist/state/video/upstreamKeyers.js'
 import { AtemMEPicker, resolveMixEffectIndex } from '../../options/mixEffect.js'
+import type { AtemTransitions, TransitionOptions } from '../../transitions.js'
+import { AtemTransitionAnimationOptions } from '../../options/fade.js'
 import {
 	AtemUSKLumaPropertiesPickers,
 	AtemUSKAdvancedChromaPropertiesPickers,
@@ -27,7 +29,7 @@ export type AtemUpstreamKeyerLumaChromaActions = {
 			clip: number
 			gain: number
 			invert: boolean
-		}
+		} & TransitionOptions
 	}
 	['uskAdvancedChromaProperties']: {
 		options: {
@@ -56,6 +58,7 @@ type AdvancedChromaPropertyKey = keyof UpstreamKeyerAdvancedChromaProperties
 export function createUpstreamKeyerLumaChromaActions(
 	atem: Atem | undefined,
 	model: ModelSpec,
+	transitions: AtemTransitions,
 	state: StateWrapper,
 ): CompanionActionDefinitions<AtemUpstreamKeyerLumaChromaActions> {
 	if (!model.USKs) {
@@ -71,6 +74,7 @@ export function createUpstreamKeyerLumaChromaActions(
 			options: convertOptionsFields({
 				mixeffect: AtemMEPicker(model),
 				key: AtemUSKPicker(model),
+				...AtemTransitionAnimationOptions(),
 				...AtemUSKLumaPropertiesPickers(),
 			}),
 			callback: async ({ options }) => {
@@ -88,7 +92,16 @@ export function createUpstreamKeyerLumaChromaActions(
 
 				if (Object.keys(newProps).length === 0) return
 
-				await atem?.setUpstreamKeyerLumaSettings(newProps, mixEffectId, keyId)
+				await transitions.runForProperties(
+					`me.${mixEffectId}.keyer.${keyId}.lumaSettings`,
+					async (props) => {
+						await atem?.setUpstreamKeyerLumaSettings(props, mixEffectId, keyId)
+					},
+					options,
+					['clip', 'gain'],
+					newProps,
+					getUSK(state.state, mixEffectId, keyId)?.lumaSettings,
+				)
 			},
 			learn: ({ options }) => {
 				const usk = getUSK(

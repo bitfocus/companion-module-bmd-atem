@@ -78,13 +78,13 @@ export function GetActionsList(
 	return {
 		...createProgramPreviewActions(atem, model, transitions, state),
 		...createTransitionActions(instance, atem, model, commandBatching, state),
-		...createUpstreamKeyerCommonActions(atem, model, state),
+		...createUpstreamKeyerCommonActions(atem, model, transitions, state),
 		...createUpstreamKeyerDVEActions(atem, model, transitions, state),
-		...createUpstreamKeyerPatternActions(atem, model, state),
-		...createUpstreamKeyerLumaChromaActions(atem, model, state),
+		...createUpstreamKeyerPatternActions(atem, model, transitions, state),
+		...createUpstreamKeyerLumaChromaActions(atem, model, transitions, state),
 		...createFadeToBlackActions(atem, model, state),
 
-		...createDownstreamKeyerActions(atem, model, state),
+		...createDownstreamKeyerActions(atem, model, transitions, state),
 		...createMacroActions(atem, model, state),
 		...createSuperSourceActions(atem, model, transitions, state),
 		...createStreamingActions(atem, model, state),
