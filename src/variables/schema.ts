@@ -85,6 +85,11 @@ export type VariablesSchema = {
 	[key: `dsk_${number}_maskLeft`]: number
 	[key: `dsk_${number}_maskRight`]: number
 
+	[key: `color_generator_${number}_hex`]: string | undefined
+	[key: `color_generator_${number}_hue`]: number | undefined
+	[key: `color_generator_${number}_saturation`]: number | undefined
+	[key: `color_generator_${number}_luma`]: number | undefined
+
 	[key: `long_${number}`]: string
 	[key: `short_${number}`]: string
 

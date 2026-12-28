@@ -22,7 +22,10 @@ import { createMediaPoolFeedbacks, type AtemMediaPoolFeedbacks } from './mediaPo
 import { createInputPortFeedbacks, type AtemInputPortFeedbacks } from './inputPorts.js'
 import { createAudioLevelFeedbacks, type AtemAudioLevelFeedbacks } from './audioLevels.js'
 
-export type FeedbackTypes = AtemTallyFeedbacks &
+import { createColorGeneratorFeedbacks, type AtemColorGeneratorFeedbacks } from './colorGenerator.js'
+
+export type FeedbackTypes = AtemColorGeneratorFeedbacks &
+	AtemTallyFeedbacks &
 	AtemProgramPreviewFeedbacks &
 	AtemUpstreamKeyerFeedbacks &
 	AtemDownstreamKeyerFeedbacks &
@@ -49,6 +52,7 @@ export function GetFeedbacksList(
 ): CompanionFeedbackDefinitions<FeedbackTypes> {
 	return {
 		...createTallyFeedbacks(model, state),
+		...createColorGeneratorFeedbacks(model, state),
 		...createProgramPreviewFeedbacks(model, state),
 		...createUpstreamKeyerFeedbacks(model, state),
 		...createDownstreamKeyerFeedbacks(model, state),

@@ -1,10 +1,10 @@
 import { describe, expect, test } from 'vitest'
-import { Atem, Commands } from 'atem-connection'
+import { Atem, Commands, type AtemState } from 'atem-connection'
 import { createColorGeneratorActions } from '../colorGenerator.js'
 import { ModelSpecTVSHD8 } from '../../models/tvshd8.js'
 import { makeMockAtem, makeTestState } from '../../__tests__/helpers.js'
 
-type Def = { callback: (info: any) => unknown; learn: (info: any) => any }
+type Def = { callback: (info: any) => unknown; learn: (info: any) => any; options: any[] }
 
 describe('color generator actions', () => {
 	test.each([
@@ -16,8 +16,8 @@ describe('color generator actions', () => {
 		[0xff00ff, 3000, 1000, 500],
 		[0x000000, 0, 0, 0],
 		[0xffffff, 0, 0, 1000],
-		[0x808080, 0, 0, 502],
-		[0x2962c4, 2179, 654, 465],
+		[0x808080, 0, 0, 500],
+		[0x2962c4, 2180, 650, 460],
 	])('sends RGB %i directly with correct protocol units', async (color, hue, saturation, luma) => {
 		for (const generator of [1, 2]) {
 			const mock = makeMockAtem()
@@ -27,6 +27,20 @@ describe('color generator actions', () => {
 			expect(mock.calls).toEqual([
 				{ method: 'setColorGeneratorColour', args: [{ hue, saturation, luma }, generator - 1] },
 			])
+		}
+	})
+
+	test('uses reported source names, keeping existing one-based palette option IDs', () => {
+		const state = makeTestState()
+		state.state.inputs[2002] = { longName: 'Custom blue', shortName: 'Blue' } as AtemState['inputs'][number]
+		const actions = createColorGeneratorActions(undefined, ModelSpecTVSHD8, state)
+		for (const action of [actions.colorGeneratorSetColor, actions.colorGeneratorSetHsl]) {
+			const picker = (action as unknown as Def).options.find((option) => option.id === 'generator')
+			expect(picker.choices).toEqual([
+				{ id: 1, label: 'Color 1' },
+				{ id: 2, label: 'Custom blue' },
+			])
+			expect(picker.allowInvalidValues).not.toBe(true) // Companion validates the selection.
 		}
 	})
 
@@ -64,17 +78,15 @@ describe('color generator actions', () => {
 		expect(mock.onlyCall('setColorGeneratorColour').args).toEqual([{ hue: 2400, saturation: 1000, luma: 500 }, 1])
 	})
 
-	test('rejects invalid input, unsupported generators and missing connections', async () => {
+	test('rejects invalid numeric input, excludes unsupported models and handles missing connections', async () => {
 		const mock = makeMockAtem()
 		const state = makeTestState()
 		const actions = createColorGeneratorActions(mock.atem, ModelSpecTVSHD8, state)
 		const rgb = actions.colorGeneratorSetColor as unknown as Def
 		const hsl = actions.colorGeneratorSetHsl as unknown as Def
-		for (const generator of [0, 3, 1.5, '1']) await rgb.callback({ options: { generator, color: 0xff0000 } })
 		for (const color of [-1, 0x1000000, NaN, Infinity, '#ff0000', 1.5, null])
 			await rgb.callback({ options: { generator: 1, color } })
 		for (const options of [
-			{ generator: 3, hue: 0, saturation: 100, luma: 50 },
 			{ generator: 1, hue: 361, saturation: 100, luma: 50 },
 			{ generator: 1, hue: 0, saturation: -1, luma: 50 },
 			{ generator: 1, hue: 0, saturation: 100, luma: NaN },

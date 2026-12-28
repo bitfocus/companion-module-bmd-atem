@@ -294,6 +294,7 @@ export default class AtemInstance extends InstanceBase<AtemSchema> {
 			macros: new Set(),
 			ssrc: new Set(),
 			mediaPlayer: new Set(),
+			colorGenerators: new Set(),
 			streaming: false,
 			recording: false,
 			fairlightAudio: new Set(),
@@ -307,6 +308,13 @@ export default class AtemInstance extends InstanceBase<AtemSchema> {
 
 		for (const path of paths) {
 			if (reInit) break
+
+			const colorMatch = path.match(/^colorGenerators\.(\d+)(?:\.|$)/)
+			if (colorMatch) {
+				changedFeedbacks.add('colorGeneratorColor')
+				changedVariables.colorGenerators.add(Number(colorMatch[1]))
+				continue
+			}
 
 			const auxMatch = path.match(/video.auxilliaries.(\d+)/)
 			if (auxMatch) {

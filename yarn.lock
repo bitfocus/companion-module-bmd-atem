@@ -885,6 +885,7 @@ __metadata:
     "@julusian/image-rs": "npm:^2.5.0"
     "@types/node": "npm:^26.6.12"
     atem-connection: "npm:4.0.0-0-nightly-feat-4-x-20261120-222507-ef07b3a3"
+    colord: "npm:^2.9.3"
     eslint: "npm:^10.17.0"
     fast-deep-equal: "npm:^3.1.3"
     husky: "npm:^9.1.7"

@@ -26,6 +26,7 @@ import {
 	updateFairlightAudioRoutingOutputVariables,
 } from './audioRouting.js'
 import type { VariablesSchema } from './schema.js'
+import { hslToRgb } from '../options/colorGenerator.js'
 import { formatAudioRoutingAsString } from '../options/fairlight-routing.js'
 
 function getSourcePresetName(instance: InstanceBaseExt, state: AtemState, id: number): string {
@@ -53,6 +54,7 @@ export interface UpdateVariablesProps {
 	macros: Set<number>
 	ssrc: Set<number>
 	mediaPlayer: Set<number>
+	colorGenerators: Set<number>
 	streaming: boolean
 	recording: boolean
 	classicAudio: Set<number>
@@ -83,6 +85,7 @@ export function updateChangedVariables(
 	for (const macro of changes.macros) updateMacroVariable(state, macro, newValues)
 	for (const ssrc of changes.ssrc) updateSuperSourceVariables(instance, state, ssrc, newValues)
 	for (const mp of changes.mediaPlayer) updateMediaPlayerVariables(state, mp, newValues)
+	for (const index of changes.colorGenerators) updateColorGeneratorVariables(state, index, newValues)
 
 	if (changes.recording) updateRecordingVariables(state, newValues)
 	if (changes.streaming) updateStreamingVariables(state, newValues)
@@ -103,6 +106,15 @@ export function updateChangedVariables(
 	if (Object.keys(newValues).length > 0) {
 		instance.setVariableValues(newValues)
 	}
+}
+
+export function updateColorGeneratorVariables(state: AtemState, index: number, values: Partial<VariablesSchema>): void {
+	const color = state.colorGenerators?.[index]
+	const id = index + 1
+	values[`color_generator_${id}_hex`] = color ? `#${hslToRgb(color).toString(16).padStart(6, '0')}` : undefined
+	values[`color_generator_${id}_hue`] = color ? color.hue / 10 : undefined
+	values[`color_generator_${id}_saturation`] = color ? color.saturation / 10 : undefined
+	values[`color_generator_${id}_luma`] = color ? color.luma / 10 : undefined
 }
 
 function updateMEProgramVariable(
@@ -796,6 +808,14 @@ export function InitVariables(instance: InstanceBaseExt, model: ModelSpec, state
 		}
 
 		updateInputVariables(src, values)
+		if (src.portType === Enums.InternalPortType.ColorGenerator) {
+			const id = src.id - 2000
+			variables[`color_generator_${id}_hex`] = { name: `${src.longName}: Current color (hex)` }
+			variables[`color_generator_${id}_hue`] = { name: `${src.longName}: Hue (degrees)` }
+			variables[`color_generator_${id}_saturation`] = { name: `${src.longName}: Saturation (%)` }
+			variables[`color_generator_${id}_luma`] = { name: `${src.longName}: Luminance (%)` }
+			updateColorGeneratorVariables(state.state, id - 1, values)
+		}
 	}
 
 	// Macros
