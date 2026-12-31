@@ -55,7 +55,9 @@ export async function encodeDataUrlForAtem(
 
 	const rgba = await transformer.toBuffer('rgba')
 	if (rgba.width !== targetWidth || rgba.height !== targetHeight) {
-		throw new Error(`Unexpected scaled image size ${rgba.width}x${rgba.height}; expected ${targetWidth}x${targetHeight}`)
+		throw new Error(
+			`Unexpected scaled image size ${rgba.width}x${rgba.height}; expected ${targetWidth}x${targetHeight}`,
+		)
 	}
 
 	// `atem.uploadStill()` automatically applies RLE encoding when `isRleEncoded` is false.

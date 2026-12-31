@@ -131,12 +131,7 @@ describe('mediaUploadStill', () => {
 	})
 
 	test('logs a warning and skips upload when videoMode is unknown', async () => {
-		const actions = createMediaPlayerActions(
-			mockInstance.instance,
-			withVideoMode(mock.atem, undefined),
-			MODEL,
-			state,
-		)
+		const actions = createMediaPlayerActions(mockInstance.instance, withVideoMode(mock.atem, undefined), MODEL, state)
 		const def = actions.mediaUploadStill as unknown as AnyDef
 
 		await def.callback({
