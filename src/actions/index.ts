@@ -95,7 +95,7 @@ export function GetActionsList(
 
 		...createAuxOutputActions(atem, model, state),
 		...createMultiviewerActions(atem, model, state),
-		...createMediaPlayerActions(atem, model, state),
+		...createMediaPlayerActions(instance, atem, model, state),
 		...createSettingsActions(atem, model, state),
 		...createInputPortActions(atem, model, state),
 
