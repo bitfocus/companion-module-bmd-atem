@@ -26,6 +26,7 @@ Devices must be controlled over a network, USB control is NOT supported.
 - Change transition rate
 - Set fade to black rate
 - Execute fade to/from black
+- Set Color 1 or Color 2
 - Run MACRO
 - Continue MACRO
 - Stop MACROS
