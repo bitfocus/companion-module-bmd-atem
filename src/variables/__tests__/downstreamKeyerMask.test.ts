@@ -5,6 +5,7 @@ import { updateDSKVariable } from '../lib.js'
 import type { VariablesSchema } from '../schema.js'
 import type { InstanceBaseExt } from '../../util.js'
 import { createDownstreamKeyerActions } from '../../actions/downstreamKeyer.js'
+import { AtemTransitions } from '../../transitions.js'
 import { ALL_MODELS } from '../../models/index.js'
 import { makeMockAtem, makeTestState } from '../../__tests__/helpers.js'
 
@@ -75,7 +76,8 @@ describe('DSK mask variables (#394)', () => {
 		const values: Partial<VariablesSchema> = {}
 		updateDSKVariable(INSTANCE, state.state, 0, values)
 
-		const def = createDownstreamKeyerActions(mock.atem, model, state).dskMask as unknown as {
+		const def = createDownstreamKeyerActions(mock.atem, model, new AtemTransitions({ fadeFps: 10 }), state)
+			.dskMask as unknown as {
 			callback: (info: any) => unknown
 		}
 		await def.callback({

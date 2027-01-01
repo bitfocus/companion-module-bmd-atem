@@ -15,6 +15,8 @@ import type {
 	UpstreamKeyerMaskSettings,
 } from 'atem-connection/dist/state/video/upstreamKeyers.js'
 import { AtemMEPicker, resolveMixEffectIndex } from '../../options/mixEffect.js'
+import type { AtemTransitions, TransitionOptions } from '../../transitions.js'
+import { AtemTransitionAnimationOptions } from '../../options/fade.js'
 import {
 	AtemUpstreamKeyerTypePicker,
 	AtemUSKFlyKeyPropertiesPickers,
@@ -61,7 +63,7 @@ export type AtemUpstreamKeyerCommonActions = {
 			maskBottom: number
 			maskLeft: number
 			maskRight: number
-		}
+		} & TransitionOptions
 	}
 	['uskFlyKeyLumaChromaPattern']: {
 		options: {
@@ -81,6 +83,7 @@ export type AtemUpstreamKeyerCommonActions = {
 export function createUpstreamKeyerCommonActions(
 	atem: Atem | undefined,
 	model: ModelSpec,
+	transitions: AtemTransitions,
 	state: StateWrapper,
 ): CompanionActionDefinitions<AtemUpstreamKeyerCommonActions> {
 	if (!model.USKs) {
@@ -212,6 +215,7 @@ export function createUpstreamKeyerCommonActions(
 			options: convertOptionsFields({
 				mixeffect: AtemMEPicker(model),
 				key: AtemUSKPicker(model),
+				...AtemTransitionAnimationOptions(),
 				...WithDropdownPropertiesPicker(MaskPropertiesPickers(16, 9, false)),
 			}),
 			callback: async ({ options }) => {
@@ -240,7 +244,16 @@ export function createUpstreamKeyerCommonActions(
 
 				if (Object.keys(newProps).length === 0) return
 
-				await atem?.setUpstreamKeyerMaskSettings(newProps, mixEffectId, keyId)
+				await transitions.runForProperties(
+					`me.${mixEffectId}.keyer.${keyId}.maskSettings`,
+					async (props) => {
+						await atem?.setUpstreamKeyerMaskSettings(props, mixEffectId, keyId)
+					},
+					options,
+					['maskTop', 'maskBottom', 'maskLeft', 'maskRight'],
+					newProps,
+					getUSK(state.state, mixEffectId, keyId)?.maskSettings,
+				)
 			},
 			learn: ({ options }) => {
 				const usk = getUSK(

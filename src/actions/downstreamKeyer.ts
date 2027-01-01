@@ -18,6 +18,8 @@ import {
 } from '../options/downstreamKeyer.js'
 import { AtemKeyFillSourcePicker, AtemKeyCutSourcePicker } from '../options/commonKeyer.js'
 import { parseSourceIdRequired } from '../options/sources.js'
+import type { AtemTransitions, TransitionOptions } from '../transitions.js'
+import { AtemTransitionAnimationOptions } from '../options/fade.js'
 
 export type AtemDownstreamKeyerActions = {
 	['dskSource']: {
@@ -43,7 +45,7 @@ export type AtemDownstreamKeyerActions = {
 			maskBottom: number
 			maskLeft: number
 			maskRight: number
-		}
+		} & TransitionOptions
 	}
 	['dskPreMultipliedKey']: {
 		options: {
@@ -54,7 +56,7 @@ export type AtemDownstreamKeyerActions = {
 			clip: number
 			gain: number
 			invert: boolean
-		}
+		} & TransitionOptions
 	}
 	['dskAuto']: {
 		options: {
@@ -79,6 +81,7 @@ export type AtemDownstreamKeyerActions = {
 export function createDownstreamKeyerActions(
 	atem: Atem | undefined,
 	model: ModelSpec,
+	transitions: AtemTransitions,
 	state: StateWrapper,
 ): CompanionActionDefinitions<AtemDownstreamKeyerActions> {
 	if (!model.DSKs) {
@@ -146,6 +149,7 @@ export function createDownstreamKeyerActions(
 			name: 'Downstream key: Set Mask',
 			options: convertOptionsFields({
 				key: AtemDSKPicker(model, 'key'),
+				...AtemTransitionAnimationOptions(),
 				...WithDropdownPropertiesPicker(MaskPropertiesPickers(16, 9, false)),
 			}),
 			callback: async ({ options }) => {
@@ -173,7 +177,16 @@ export function createDownstreamKeyerActions(
 
 				if (Object.keys(newProps).length === 0) return
 
-				await atem?.setDownstreamKeyMaskSettings(newProps, keyId)
+				await transitions.runForProperties(
+					`dsk.${keyId}.mask`,
+					async (props) => {
+						await atem?.setDownstreamKeyMaskSettings(props, keyId)
+					},
+					options,
+					['top', 'bottom', 'left', 'right'],
+					newProps,
+					getDSK(state.state, keyId)?.properties?.mask,
+				)
 			},
 			learn: ({ options }) => {
 				const dsk = getDSK(state.state, resolveDownstreamKeyerIndex(model, options.key))
@@ -195,6 +208,7 @@ export function createDownstreamKeyerActions(
 			name: 'Downstream key: Set Pre Multiplied Key',
 			options: convertOptionsFields({
 				key: AtemDSKPicker(model, 'key'),
+				...AtemTransitionAnimationOptions(),
 				...AtemDSKPreMultipliedKeyPropertiesPickers(),
 			}),
 			callback: async ({ options }) => {
@@ -219,7 +233,16 @@ export function createDownstreamKeyerActions(
 
 				if (Object.keys(newProps).length === 0) return
 
-				await atem?.setDownstreamKeyGeneralProperties(newProps, keyId)
+				await transitions.runForProperties(
+					`dsk.${keyId}.general`,
+					async (props) => {
+						await atem?.setDownstreamKeyGeneralProperties(props, keyId)
+					},
+					options,
+					['clip', 'gain'],
+					newProps,
+					getDSK(state.state, keyId)?.properties,
+				)
 			},
 			learn: ({ options }) => {
 				const dsk = getDSK(state.state, resolveDownstreamKeyerIndex(model, options.key))

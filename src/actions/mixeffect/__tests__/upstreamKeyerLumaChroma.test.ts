@@ -4,6 +4,7 @@ import { createUpstreamKeyerLumaChromaActions } from '../upstreamKeyerLumaChroma
 import { ALL_MODELS } from '../../../models/index.js'
 import type { ModelSpec } from '../../../models/types.js'
 import { makeMockAtem, makeTestState } from '../../../__tests__/helpers.js'
+import { AtemTransitions } from '../../../transitions.js'
 
 // Coverage for the luma + advanced chroma USK actions added to finish #132. Clip/gain and every
 // advanced-chroma field are stored by the ATEM in tenths, so the action scales by 10 on send and
@@ -23,7 +24,7 @@ describe('USK luma + advanced chroma (#132)', () => {
 	})
 
 	function actions() {
-		return createUpstreamKeyerLumaChromaActions(mock.atem, MODEL, state)
+		return createUpstreamKeyerLumaChromaActions(mock.atem, MODEL, new AtemTransitions({ fadeFps: 10 }), state)
 	}
 
 	test('luma: sends clip/gain in tenths and passes booleans through', async () => {
